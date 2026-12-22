@@ -1,0 +1,3345 @@
+{
+  "platform": "linux-x86_64",
+  "host": "AMD EPYC 9454 (Ubuntu Linux x86_64)",
+  "timestamp": "2026-12-22T20:15:54.040Z",
+  "samples": 3,
+  "engines": [
+    {
+      "id": "ibex3-interp",
+      "label": "Ibex3 (Interpreter / JIT-less)",
+      "category": "ibex",
+      "jit": false,
+      "aot": false,
+      "binBytes": 4321632,
+      "version": "origin/main 0f32e15"
+    },
+    {
+      "id": "ibex3-jit",
+      "label": "Ibex3 (x86_64 JIT)",
+      "category": "ibex",
+      "jit": true,
+      "aot": false,
+      "binBytes": 10084064,
+      "version": "origin/main 0f32e15"
+    },
+    {
+      "id": "ibex3-aot",
+      "label": "Ibex3 (Native AOT)",
+      "category": "ibex",
+      "jit": false,
+      "aot": true,
+      "binBytes": 18237024,
+      "version": "origin/main 0f32e15"
+    },
+    {
+      "id": "bun",
+      "label": "Bun (JSC JIT)",
+      "category": "jit",
+      "jit": true,
+      "aot": false,
+      "binBytes": 92752752,
+      "version": "1.3.14"
+    },
+    {
+      "id": "bun-aot",
+      "label": "Bun AOT (--compile)",
+      "category": "aot",
+      "jit": true,
+      "aot": true,
+      "binBytes": 92752752,
+      "version": "1.3.14"
+    },
+    {
+      "id": "node-v8",
+      "label": "Node.js (V8 JIT)",
+      "category": "jit",
+      "jit": true,
+      "aot": false,
+      "binBytes": 122523096,
+      "version": "v24.13.1"
+    },
+    {
+      "id": "node-v8-jitless",
+      "label": "Node.js (V8 --jitless)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 122523096,
+      "version": "v24.13.1"
+    },
+    {
+      "id": "hermes",
+      "label": "Hermes (HBC Interpreter)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 7280200,
+      "version": null
+    },
+    {
+      "id": "quickjs-ng",
+      "label": "QuickJS-ng",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 1442008,
+      "version": "664effe"
+    },
+    {
+      "id": "primjs",
+      "label": "PrimJS (Lynx)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 1287656,
+      "version": "6adcf08"
+    },
+    {
+      "id": "lumen-bytecode",
+      "label": "Lumen (Bytecode JIT-less)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 16548136,
+      "version": "8103775"
+    },
+    {
+      "id": "brimstone",
+      "label": "Brimstone (Rust)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 9917608,
+      "version": "3688945"
+    },
+    {
+      "id": "boa",
+      "label": "Boa (Rust)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 33880704,
+      "version": "a16783b"
+    },
+    {
+      "id": "jillclimb",
+      "label": "Jillclimb (Safe Rust)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 18770208,
+      "version": "0ebfe1c"
+    }
+  ],
+  "v8_v7": {
+    "ibex3-interp": {
+      "ok": true,
+      "median": {
+        "Richards": 1712,
+        "DeltaBlue": 1636,
+        "Crypto": 1175,
+        "RayTrace": 2922,
+        "EarleyBoyer": 4745,
+        "RegExp": 7945,
+        "Splay": 7416,
+        "NavierStokes": 2906,
+        "Score": 2871,
+        "wall_ms": 24771.639844,
+        "rss_kib": 581900
+      },
+      "runs": [
+        {
+          "Richards": 2062,
+          "DeltaBlue": 2182,
+          "Crypto": 1740,
+          "RayTrace": 5391,
+          "EarleyBoyer": 6910,
+          "RegExp": 10605,
+          "Splay": 8246,
+          "NavierStokes": 3411,
+          "Score": 4144,
+          "wall_ms": 24633.332583,
+          "rss_kib": 584000
+        },
+        {
+          "Richards": 1712,
+          "DeltaBlue": 1636,
+          "Crypto": 1175,
+          "RayTrace": 2787,
+          "EarleyBoyer": 4668,
+          "RegExp": 5637,
+          "Splay": 4661,
+          "NavierStokes": 2021,
+          "Score": 2628,
+          "wall_ms": 25766.62998,
+          "rss_kib": 580992
+        },
+        {
+          "Richards": 1214,
+          "DeltaBlue": 1373,
+          "Crypto": 1168,
+          "RayTrace": 2922,
+          "EarleyBoyer": 4745,
+          "RegExp": 7945,
+          "Splay": 7416,
+          "NavierStokes": 2906,
+          "Score": 2871,
+          "wall_ms": 24771.639844,
+          "rss_kib": 581900
+        }
+      ]
+    },
+    "ibex3-jit": {
+      "ok": true,
+      "median": {
+        "Richards": 61087,
+        "DeltaBlue": 120745,
+        "Crypto": 54735,
+        "RayTrace": 63343,
+        "EarleyBoyer": 57070,
+        "RegExp": 22752,
+        "Splay": 35734,
+        "NavierStokes": 59538,
+        "Score": 51720,
+        "wall_ms": 20092.254797,
+        "rss_kib": 591360
+      },
+      "runs": [
+        {
+          "Richards": 43252,
+          "DeltaBlue": 79871,
+          "Crypto": 52899,
+          "RayTrace": 63343,
+          "EarleyBoyer": 53156,
+          "RegExp": 22752,
+          "Splay": 35734,
+          "NavierStokes": 59538,
+          "Score": 48333,
+          "wall_ms": 20071.674385,
+          "rss_kib": 591360
+        },
+        {
+          "Richards": 61087,
+          "DeltaBlue": 120745,
+          "Crypto": 66841,
+          "RayTrace": 46915,
+          "EarleyBoyer": 64263,
+          "RegExp": 18766,
+          "Splay": 41772,
+          "NavierStokes": 43943,
+          "Score": 51720,
+          "wall_ms": 20092.254797,
+          "rss_kib": 570976
+        },
+        {
+          "Richards": 61334,
+          "DeltaBlue": 123991,
+          "Crypto": 54735,
+          "RayTrace": 79845,
+          "EarleyBoyer": 57070,
+          "RegExp": 24523,
+          "Splay": 23901,
+          "NavierStokes": 74497,
+          "Score": 54925,
+          "wall_ms": 20099.601327,
+          "rss_kib": 592952
+        }
+      ]
+    },
+    "ibex3-aot": {
+      "ok": true,
+      "median": {
+        "Richards": 1234,
+        "DeltaBlue": 1587,
+        "Crypto": 9559,
+        "RayTrace": 2572,
+        "EarleyBoyer": 8359,
+        "RegExp": 6741,
+        "Splay": 7733,
+        "NavierStokes": 49961,
+        "Score": 6458,
+        "wall_ms": 21283.82701,
+        "rss_kib": 580216
+      },
+      "runs": [
+        {
+          "Richards": 1179,
+          "DeltaBlue": 1422,
+          "Crypto": 9520,
+          "RayTrace": 2479,
+          "EarleyBoyer": 6421,
+          "RegExp": 6520,
+          "Splay": 7188,
+          "NavierStokes": 49961,
+          "Score": 5270,
+          "wall_ms": 21308.059963,
+          "rss_kib": 580216
+        },
+        {
+          "Richards": 1234,
+          "DeltaBlue": 1587,
+          "Crypto": 9559,
+          "RayTrace": 2572,
+          "EarleyBoyer": 8792,
+          "RegExp": 10072,
+          "Splay": 11115,
+          "NavierStokes": 63812,
+          "Score": 6458,
+          "wall_ms": 20196.521459,
+          "rss_kib": 641592
+        },
+        {
+          "Richards": 2415,
+          "DeltaBlue": 3157,
+          "Crypto": 9883,
+          "RayTrace": 3102,
+          "EarleyBoyer": 8359,
+          "RegExp": 6741,
+          "Splay": 7733,
+          "NavierStokes": 47340,
+          "Score": 6845,
+          "wall_ms": 21283.82701,
+          "rss_kib": 579896
+        }
+      ]
+    },
+    "bun": {
+      "ok": true,
+      "median": {
+        "Richards": 44653,
+        "DeltaBlue": 53694,
+        "Crypto": 48117,
+        "RayTrace": 127944,
+        "EarleyBoyer": 65331,
+        "RegExp": 14685,
+        "Splay": 40208,
+        "NavierStokes": 40365,
+        "Score": 45827,
+        "wall_ms": 20155.961462,
+        "rss_kib": 336896
+      },
+      "runs": [
+        {
+          "Richards": 51541,
+          "DeltaBlue": 53694,
+          "Crypto": 60212,
+          "RayTrace": 137194,
+          "EarleyBoyer": 52265,
+          "RegExp": 16216,
+          "Splay": 50550,
+          "NavierStokes": 40621,
+          "Score": 50115,
+          "wall_ms": 20155.961462,
+          "rss_kib": 372356
+        },
+        {
+          "Richards": 27179,
+          "DeltaBlue": 34652,
+          "Crypto": 46034,
+          "RayTrace": 127944,
+          "EarleyBoyer": 65331,
+          "RegExp": 6952,
+          "Splay": 40134,
+          "NavierStokes": 37470,
+          "Score": 37352,
+          "wall_ms": 20167.306405,
+          "rss_kib": 324048
+        },
+        {
+          "Richards": 44653,
+          "DeltaBlue": 65589,
+          "Crypto": 48117,
+          "RayTrace": 81991,
+          "EarleyBoyer": 70640,
+          "RegExp": 14685,
+          "Splay": 40208,
+          "NavierStokes": 40365,
+          "Score": 45827,
+          "wall_ms": 20141.231404,
+          "rss_kib": 336896
+        }
+      ]
+    },
+    "bun-aot": {
+      "ok": false,
+      "error": "exit 1: 1023 |       l = xl * l + ((m & 8191) << 13) + w_array[j] + c2;\n1024 |       c2 = (l >> 26) + (m >> 13) + xh * h;\n1025 |       w_array[j++] = l & 67108863;\n1026 |     }\n1027 |     return c2;\n1028 |   setupEngine = function(fn, bits) {\n                    ^\nReferenceError: setupEngine is not defined\n"
+    },
+    "node-v8": {
+      "ok": true,
+      "median": {
+        "Richards": 41533,
+        "DeltaBlue": 90925,
+        "Crypto": 36442,
+        "RayTrace": 42475,
+        "EarleyBoyer": 64726,
+        "RegExp": 12975,
+        "Splay": 39662,
+        "NavierStokes": 46449,
+        "Score": 34384,
+        "wall_ms": 20229.101826,
+        "rss_kib": 613976
+      },
+      "runs": [
+        {
+          "Richards": 41734,
+          "DeltaBlue": 90925,
+          "Crypto": 47884,
+          "RayTrace": 67339,
+          "EarleyBoyer": 91913,
+          "RegExp": 12975,
+          "Splay": 41487,
+          "NavierStokes": 46449,
+          "Score": 47987,
+          "wall_ms": 20201.350632,
+          "rss_kib": 613976
+        },
+        {
+          "Richards": 41533,
+          "DeltaBlue": 91587,
+          "Crypto": 36442,
+          "RayTrace": 42475,
+          "EarleyBoyer": 43898,
+          "RegExp": 6025,
+          "Splay": 21139,
+          "NavierStokes": 35953,
+          "Score": 32296,
+          "wall_ms": 20317.120618,
+          "rss_kib": 584132
+        },
+        {
+          "Richards": 23310,
+          "DeltaBlue": 46177,
+          "Crypto": 27313,
+          "RayTrace": 41324,
+          "EarleyBoyer": 64726,
+          "RegExp": 13442,
+          "Splay": 39662,
+          "NavierStokes": 46598,
+          "Score": 34384,
+          "wall_ms": 20229.101826,
+          "rss_kib": 638728
+        }
+      ]
+    },
+    "node-v8-jitless": {
+      "ok": true,
+      "median": {
+        "Richards": 1684,
+        "DeltaBlue": 1957,
+        "Crypto": 1416,
+        "RayTrace": 5101,
+        "EarleyBoyer": 7589,
+        "RegExp": 4174,
+        "Splay": 8100,
+        "NavierStokes": 2155,
+        "Score": 3312,
+        "wall_ms": 25614.152965,
+        "rss_kib": 516864
+      },
+      "runs": [
+        {
+          "Richards": 1684,
+          "DeltaBlue": 1964,
+          "Crypto": 1566,
+          "RayTrace": 5164,
+          "EarleyBoyer": 7589,
+          "RegExp": 4178,
+          "Splay": 8100,
+          "NavierStokes": 2155,
+          "Score": 3321,
+          "wall_ms": 25614.152965,
+          "rss_kib": 513024
+        },
+        {
+          "Richards": 1672,
+          "DeltaBlue": 1957,
+          "Crypto": 1416,
+          "RayTrace": 5101,
+          "EarleyBoyer": 7864,
+          "RegExp": 4174,
+          "Splay": 8133,
+          "NavierStokes": 2295,
+          "Score": 3312,
+          "wall_ms": 24523.671157,
+          "rss_kib": 562176
+        },
+        {
+          "Richards": 1698,
+          "DeltaBlue": 1091,
+          "Crypto": 891,
+          "RayTrace": 2765,
+          "EarleyBoyer": 7215,
+          "RegExp": 2417,
+          "Splay": 4963,
+          "NavierStokes": 1320,
+          "Score": 2186,
+          "wall_ms": 29154.79839,
+          "rss_kib": 516864
+        }
+      ]
+    },
+    "hermes": {
+      "ok": true,
+      "median": {
+        "Richards": 1574,
+        "DeltaBlue": 1775,
+        "Crypto": 2121,
+        "RayTrace": 5416,
+        "EarleyBoyer": 5644,
+        "RegExp": 699,
+        "Splay": 4245,
+        "NavierStokes": 3744,
+        "Score": 2558,
+        "wall_ms": 26952.219371,
+        "rss_kib": 256312
+      },
+      "runs": [
+        {
+          "Richards": 1005,
+          "DeltaBlue": 1585,
+          "Crypto": 1961,
+          "RayTrace": 5364,
+          "EarleyBoyer": 5644,
+          "RegExp": 699,
+          "Splay": 4245,
+          "NavierStokes": 3744,
+          "Score": 2386,
+          "wall_ms": 27937.678851,
+          "rss_kib": 261048
+        },
+        {
+          "Richards": 1574,
+          "DeltaBlue": 1788,
+          "Crypto": 2121,
+          "RayTrace": 5416,
+          "EarleyBoyer": 5591,
+          "RegExp": 685,
+          "Splay": 3615,
+          "NavierStokes": 4100,
+          "Score": 2558,
+          "wall_ms": 26952.219371,
+          "rss_kib": 256312
+        },
+        {
+          "Richards": 1686,
+          "DeltaBlue": 1775,
+          "Crypto": 2159,
+          "RayTrace": 5484,
+          "EarleyBoyer": 5865,
+          "RegExp": 711,
+          "Splay": 5183,
+          "NavierStokes": 3600,
+          "Score": 2692,
+          "wall_ms": 26832.677346,
+          "rss_kib": 240644
+        }
+      ]
+    },
+    "quickjs-ng": {
+      "ok": true,
+      "median": {
+        "Richards": 833,
+        "DeltaBlue": 836,
+        "Crypto": 908,
+        "RayTrace": 1758,
+        "EarleyBoyer": 2264,
+        "RegExp": 421,
+        "Splay": 3427,
+        "NavierStokes": 1824,
+        "Score": 1269,
+        "wall_ms": 37101.10534,
+        "rss_kib": 157980
+      },
+      "runs": [
+        {
+          "Richards": 833,
+          "DeltaBlue": 836,
+          "Crypto": 908,
+          "RayTrace": 1807,
+          "EarleyBoyer": 2284,
+          "RegExp": 384,
+          "Splay": 3692,
+          "NavierStokes": 1814,
+          "Score": 1269,
+          "wall_ms": 37101.10534,
+          "rss_kib": 157936
+        },
+        {
+          "Richards": 833,
+          "DeltaBlue": 856,
+          "Crypto": 935,
+          "RayTrace": 1758,
+          "EarleyBoyer": 2264,
+          "RegExp": 437,
+          "Splay": 3427,
+          "NavierStokes": 1874,
+          "Score": 1286,
+          "wall_ms": 37001.882859,
+          "rss_kib": 157980
+        },
+        {
+          "Richards": 804,
+          "DeltaBlue": 524,
+          "Crypto": 585,
+          "RayTrace": 909,
+          "EarleyBoyer": 1264,
+          "RegExp": 421,
+          "Splay": 3341,
+          "NavierStokes": 1824,
+          "Score": 961,
+          "wall_ms": 43398.286659,
+          "rss_kib": 158228
+        }
+      ]
+    },
+    "primjs": {
+      "ok": true,
+      "median": {
+        "Richards": 489,
+        "DeltaBlue": 527,
+        "Crypto": 620,
+        "RayTrace": 1201,
+        "EarleyBoyer": 1687,
+        "RegExp": 402,
+        "Splay": 1429,
+        "NavierStokes": 858,
+        "Score": 803,
+        "wall_ms": 45281.978213,
+        "rss_kib": 217944
+      },
+      "runs": [
+        {
+          "Richards": 805,
+          "DeltaBlue": 615,
+          "Crypto": 654,
+          "RayTrace": 1211,
+          "EarleyBoyer": 1687,
+          "RegExp": 441,
+          "Splay": 986,
+          "NavierStokes": 684,
+          "Score": 816,
+          "wall_ms": 45281.978213,
+          "rss_kib": 214976
+        },
+        {
+          "Richards": 426,
+          "DeltaBlue": 421,
+          "Crypto": 410,
+          "RayTrace": 580,
+          "EarleyBoyer": 776,
+          "RegExp": 402,
+          "Splay": 1704,
+          "NavierStokes": 858,
+          "Score": 611,
+          "wall_ms": 52820.797323,
+          "rss_kib": 221184
+        },
+        {
+          "Richards": 489,
+          "DeltaBlue": 527,
+          "Crypto": 620,
+          "RayTrace": 1201,
+          "EarleyBoyer": 1714,
+          "RegExp": 384,
+          "Splay": 1429,
+          "NavierStokes": 960,
+          "Score": 803,
+          "wall_ms": 44156.312104,
+          "rss_kib": 217944
+        }
+      ]
+    },
+    "lumen-bytecode": {
+      "ok": true,
+      "median": {
+        "Richards": 246,
+        "DeltaBlue": 249,
+        "Crypto": 278,
+        "RayTrace": 565,
+        "EarleyBoyer": 659,
+        "RegExp": 1677,
+        "Splay": 1750,
+        "NavierStokes": 541,
+        "Score": 565,
+        "wall_ms": 57267.901716,
+        "rss_kib": 284624
+      },
+      "runs": [
+        {
+          "Richards": 232,
+          "DeltaBlue": 213,
+          "Crypto": 237,
+          "RayTrace": 560,
+          "EarleyBoyer": 648,
+          "RegExp": 1305,
+          "Splay": 1716,
+          "NavierStokes": 540,
+          "Score": 517,
+          "wall_ms": 60402.957029,
+          "rss_kib": 288396
+        },
+        {
+          "Richards": 246,
+          "DeltaBlue": 252,
+          "Crypto": 278,
+          "RayTrace": 565,
+          "EarleyBoyer": 659,
+          "RegExp": 1677,
+          "Splay": 1785,
+          "NavierStokes": 543,
+          "Score": 565,
+          "wall_ms": 57267.901716,
+          "rss_kib": 283076
+        },
+        {
+          "Richards": 248,
+          "DeltaBlue": 249,
+          "Crypto": 284,
+          "RayTrace": 566,
+          "EarleyBoyer": 667,
+          "RegExp": 1764,
+          "Splay": 1750,
+          "NavierStokes": 541,
+          "Score": 570,
+          "wall_ms": 56780.347547,
+          "rss_kib": 284624
+        }
+      ]
+    },
+    "brimstone": {
+      "ok": true,
+      "median": {
+        "Richards": 1583,
+        "DeltaBlue": 1831,
+        "Crypto": 1611,
+        "RayTrace": 2132,
+        "EarleyBoyer": 3988,
+        "RegExp": 2839,
+        "Splay": 7864,
+        "NavierStokes": 2452,
+        "Score": 2587,
+        "wall_ms": 26755.89502,
+        "rss_kib": 1064372
+      },
+      "runs": [
+        {
+          "Richards": 1589,
+          "DeltaBlue": 1856,
+          "Crypto": 1611,
+          "RayTrace": 2132,
+          "EarleyBoyer": 3988,
+          "RegExp": 2813,
+          "Splay": 7196,
+          "NavierStokes": 2452,
+          "Score": 2587,
+          "wall_ms": 27761.128233,
+          "rss_kib": 1064380
+        },
+        {
+          "Richards": 1566,
+          "DeltaBlue": 1831,
+          "Crypto": 1515,
+          "RayTrace": 2151,
+          "EarleyBoyer": 3946,
+          "RegExp": 2847,
+          "Splay": 7896,
+          "NavierStokes": 2368,
+          "Score": 2580,
+          "wall_ms": 26672.044681,
+          "rss_kib": 1063608
+        },
+        {
+          "Richards": 1583,
+          "DeltaBlue": 1795,
+          "Crypto": 1613,
+          "RayTrace": 2118,
+          "EarleyBoyer": 3991,
+          "RegExp": 2839,
+          "Splay": 7864,
+          "NavierStokes": 2499,
+          "Score": 2611,
+          "wall_ms": 26755.89502,
+          "rss_kib": 1064372
+        }
+      ]
+    },
+    "boa": {
+      "ok": true,
+      "median": {
+        "Richards": 227,
+        "DeltaBlue": 199,
+        "Crypto": 259,
+        "RayTrace": 353,
+        "EarleyBoyer": 453,
+        "RegExp": 41.1,
+        "Splay": 772,
+        "NavierStokes": 501,
+        "Score": 260,
+        "wall_ms": 158696.637356,
+        "rss_kib": 265492
+      },
+      "runs": [
+        {
+          "Richards": 227,
+          "DeltaBlue": 199,
+          "Crypto": 260,
+          "RayTrace": 353,
+          "EarleyBoyer": 453,
+          "RegExp": 61.4,
+          "Splay": 801,
+          "NavierStokes": 501,
+          "Score": 287,
+          "wall_ms": 122024.780181,
+          "rss_kib": 265492
+        },
+        {
+          "Richards": 227,
+          "DeltaBlue": 200,
+          "Crypto": 259,
+          "RayTrace": 354,
+          "EarleyBoyer": 454,
+          "RegExp": 32.3,
+          "Splay": 647,
+          "NavierStokes": 494,
+          "Score": 258,
+          "wall_ms": 165611.882755,
+          "rss_kib": 263060
+        },
+        {
+          "Richards": 222,
+          "DeltaBlue": 192,
+          "Crypto": 230,
+          "RayTrace": 350,
+          "EarleyBoyer": 384,
+          "RegExp": 41.1,
+          "Splay": 772,
+          "NavierStokes": 502,
+          "Score": 260,
+          "wall_ms": 158696.637356,
+          "rss_kib": 267888
+        }
+      ]
+    },
+    "jillclimb": {
+      "ok": false,
+      "error": "exit 1: Error: missing host capability: Clock\nCommand exited with non-zero status 1\n__RSS__ 16100\n"
+    }
+  },
+  "workloads": {
+    "exact3-shop-page": {
+      "suite": "exact",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.6418,
+          "median_wall_ms": 25.633013,
+          "median_rss_kib": 9984,
+          "check": "1834000098",
+          "runs": [
+            0.6418,
+            0.6731,
+            0.5561
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.5768,
+          "median_wall_ms": 24.107693,
+          "median_rss_kib": 12288,
+          "check": "1834000098",
+          "runs": [
+            0.5768,
+            0.5485,
+            0.5866
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.2591,
+          "median_wall_ms": 12.585429,
+          "median_rss_kib": 9216,
+          "check": "1834000098",
+          "runs": [
+            0.2617,
+            0.2582,
+            0.2591
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 0.5623,
+          "median_wall_ms": 37.263299,
+          "median_rss_kib": 56832,
+          "check": "1834000098",
+          "runs": [
+            0.5592,
+            0.6015,
+            0.5623
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 0.9367,
+          "median_wall_ms": 58.090908,
+          "median_rss_kib": 52992,
+          "check": "1834000098",
+          "runs": [
+            0.9547,
+            0.844,
+            0.9367
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 0.8233,
+          "median_wall_ms": 62.007968,
+          "median_rss_kib": 54528,
+          "check": "1834000098",
+          "runs": [
+            0.9278,
+            0.7125,
+            0.8233
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 0.818,
+          "median_wall_ms": 57.716737,
+          "median_rss_kib": 47616,
+          "check": "1834000098",
+          "runs": [
+            0.8249,
+            0.8031,
+            0.818
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 1.08,
+          "median_wall_ms": 39.342189,
+          "median_rss_kib": 13056,
+          "check": "1834000098",
+          "runs": [
+            1.08,
+            1.12,
+            1.08
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 1.9275,
+          "median_wall_ms": 59.71738,
+          "median_rss_kib": 3072,
+          "check": "1834000098",
+          "runs": [
+            1.9275,
+            1.9723,
+            1.8817
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 2.36,
+          "median_wall_ms": 72.106704,
+          "median_rss_kib": 5376,
+          "check": "1834000098",
+          "runs": [
+            2.36,
+            2.36,
+            2.36
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 3.7128,
+          "check": "1834000098",
+          "runs": [
+            3.6796,
+            3.7128,
+            3.7472
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 2.04,
+          "median_wall_ms": 63.432085,
+          "median_rss_kib": 28416,
+          "check": "1834000098",
+          "runs": [
+            2.04,
+            2.08,
+            2
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 10.32,
+          "median_wall_ms": 308.506295,
+          "median_rss_kib": 19200,
+          "check": "1834000098",
+          "runs": [
+            10.32,
+            10.32,
+            13.52
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 106.56852833333333,
+          "runs": [
+            106.56852833333333,
+            106.63935133333332,
+            105.67673599999999
+          ]
+        }
+      }
+    },
+    "exact3-ui-reconcile": {
+      "suite": "exact",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 6.4554,
+          "median_wall_ms": 190.269104,
+          "median_rss_kib": 16128,
+          "check": "-240866684",
+          "runs": [
+            6.4554,
+            6.7733,
+            6.3267
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 7.0501,
+          "median_wall_ms": 214.004298,
+          "median_rss_kib": 21504,
+          "check": "-240866684",
+          "runs": [
+            6.5306,
+            7.0501,
+            7.3599
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 2.5864,
+          "median_wall_ms": 80.050538,
+          "median_rss_kib": 16896,
+          "check": "-240866684",
+          "runs": [
+            2.5864,
+            2.6022,
+            2.493
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 3.8116,
+          "median_wall_ms": 141.161308,
+          "median_rss_kib": 88320,
+          "check": "-240866684",
+          "runs": [
+            2.3913,
+            3.8116,
+            4.0078
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 2.6485,
+          "median_wall_ms": 108.479366,
+          "median_rss_kib": 83712,
+          "check": "-240866684",
+          "runs": [
+            2.6485,
+            4.1444,
+            2.4724
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 2.1535,
+          "median_wall_ms": 98.998216,
+          "median_rss_kib": 67584,
+          "check": "-240866684",
+          "runs": [
+            2.9963,
+            2.1535,
+            2.0281
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 7.2408,
+          "median_wall_ms": 262.084552,
+          "median_rss_kib": 59136,
+          "check": "-240866684",
+          "runs": [
+            8.3415,
+            7.2408,
+            6.0362
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 7.36,
+          "median_wall_ms": 219.098654,
+          "median_rss_kib": 31488,
+          "check": "-240866684",
+          "runs": [
+            7.44,
+            7.32,
+            7.36
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 16.7066,
+          "median_wall_ms": 476.140066,
+          "median_rss_kib": 3072,
+          "check": "-240866684",
+          "runs": [
+            16.7066,
+            17.5853,
+            16.2758
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 22.6,
+          "median_wall_ms": 638.060541,
+          "median_rss_kib": 6144,
+          "check": "-240866684",
+          "runs": [
+            22.56,
+            22.6,
+            22.68
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 31.5125,
+          "check": "-240866684",
+          "runs": [
+            31.5125,
+            31.5287,
+            31.3845
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 25.24,
+          "median_wall_ms": 716.507572,
+          "median_rss_kib": 77100,
+          "check": "-240866684",
+          "runs": [
+            15.68,
+            25.24,
+            26.24
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 62.32,
+          "median_wall_ms": 1825.42529,
+          "median_rss_kib": 17664,
+          "check": "-240866684",
+          "runs": [
+            101.88,
+            61.88,
+            62.32
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 1904.6788895,
+          "runs": [
+            1252.8155856666667,
+            2051.4227683333334,
+            1904.6788895
+          ]
+        }
+      }
+    },
+    "rn-bridge-styles": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.822,
+          "median_wall_ms": 86.957585,
+          "median_rss_kib": 12288,
+          "check": "-1636085280",
+          "runs": [
+            2.7938,
+            2.8432,
+            2.822
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 2.7675,
+          "median_wall_ms": 84.793305,
+          "median_rss_kib": 16128,
+          "check": "-1636085280",
+          "runs": [
+            2.7675,
+            2.8327,
+            2.7526
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 2.5055,
+          "median_wall_ms": 77.543545,
+          "median_rss_kib": 11768,
+          "check": "-1636085280",
+          "runs": [
+            2.5055,
+            2.4955,
+            2.5128
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 2.302,
+          "median_wall_ms": 89.581912,
+          "median_rss_kib": 82944,
+          "check": "-1636085280",
+          "runs": [
+            2.302,
+            2.3447,
+            2.2922
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 2.2963,
+          "median_wall_ms": 90.503376,
+          "median_rss_kib": 79104,
+          "check": "-1636085280",
+          "runs": [
+            2.3254,
+            2.288,
+            2.2963
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 2.8733,
+          "median_wall_ms": 114.760534,
+          "median_rss_kib": 59904,
+          "check": "-1636085280",
+          "runs": [
+            2.8733,
+            2.8894,
+            2.8705
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 3.9764,
+          "median_wall_ms": 146.555894,
+          "median_rss_kib": 52992,
+          "check": "-1636085280",
+          "runs": [
+            3.8896,
+            3.9764,
+            3.9795
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 6.16,
+          "median_wall_ms": 184.39006,
+          "median_rss_kib": 22272,
+          "check": "-1636085280",
+          "runs": [
+            6.24,
+            6.16,
+            6.16
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 12.2728,
+          "median_wall_ms": 348.526021,
+          "median_rss_kib": 3840,
+          "check": "-1636085280",
+          "runs": [
+            12.2728,
+            12.2937,
+            12.1952
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 14.48,
+          "median_wall_ms": 412.234561,
+          "median_rss_kib": 5376,
+          "check": "-1636085280",
+          "runs": [
+            14.32,
+            14.48,
+            14.64
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 14.9765,
+          "check": "-1636085280",
+          "runs": [
+            15.2918,
+            14.7797,
+            14.9765
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 17.24,
+          "median_wall_ms": 490.037003,
+          "median_rss_kib": 74708,
+          "check": "-1636085280",
+          "runs": [
+            17.56,
+            17.24,
+            17.24
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 71.72,
+          "median_wall_ms": 2024.608933,
+          "median_rss_kib": 23040,
+          "check": "-1636085280",
+          "runs": [
+            70.72,
+            73.84,
+            71.72
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 477.19732300000004,
+          "runs": [
+            477.19732300000004,
+            476.3784581666667,
+            492.3543176666667
+          ]
+        }
+      }
+    },
+    "rn-virtualized-list": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.5387,
+          "median_wall_ms": 20.037584,
+          "median_rss_kib": 9984,
+          "check": "1330282902",
+          "runs": [
+            0.5405,
+            0.5367,
+            0.5387
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.4174,
+          "median_wall_ms": 16.852824,
+          "median_rss_kib": 14592,
+          "check": "1330282902",
+          "runs": [
+            0.4168,
+            0.4192,
+            0.4174
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.3749,
+          "median_wall_ms": 16.592223,
+          "median_rss_kib": 9216,
+          "check": "1330282902",
+          "runs": [
+            0.3748,
+            0.375,
+            0.3749
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 0.3304,
+          "median_wall_ms": 30.918005,
+          "median_rss_kib": 55296,
+          "check": "1330282902",
+          "runs": [
+            0.3382,
+            0.3304,
+            0.33
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 0.3311,
+          "median_wall_ms": 30.248841,
+          "median_rss_kib": 51456,
+          "check": "1330282902",
+          "runs": [
+            0.3311,
+            0.331,
+            0.3388
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 0.1668,
+          "median_wall_ms": 32.087791,
+          "median_rss_kib": 55296,
+          "check": "1330282902",
+          "runs": [
+            0.1668,
+            0.1681,
+            0.1586
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 0.6714,
+          "median_wall_ms": 50.991142,
+          "median_rss_kib": 48384,
+          "check": "1330282902",
+          "runs": [
+            0.6714,
+            0.6739,
+            0.6657
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 0.76,
+          "median_wall_ms": 29.48975,
+          "median_rss_kib": 13056,
+          "check": "1330282902",
+          "runs": [
+            0.76,
+            0.72,
+            0.76
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 1.5874,
+          "median_wall_ms": 50.121697,
+          "median_rss_kib": 3072,
+          "check": "1330282902",
+          "runs": [
+            1.5441,
+            1.5874,
+            1.8306
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 2.36,
+          "median_wall_ms": 74.174918,
+          "median_rss_kib": 5376,
+          "check": "1330282902",
+          "runs": [
+            2.48,
+            2.36,
+            2.36
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 4.5125,
+          "check": "1330282902",
+          "runs": [
+            4.5125,
+            4.4735,
+            4.6819
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 1.16,
+          "median_wall_ms": 39.459225,
+          "median_rss_kib": 18432,
+          "check": "1330282902",
+          "runs": [
+            1.12,
+            1.16,
+            1.16
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 6.48,
+          "median_wall_ms": 199.52751,
+          "median_rss_kib": 17664,
+          "check": "1330282902",
+          "runs": [
+            6.44,
+            6.48,
+            6.48
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 227.68548583333336,
+          "runs": [
+            227.02923566666666,
+            227.89559716666668,
+            227.68548583333336
+          ]
+        }
+      }
+    },
+    "rn-expo-router": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 5.7135,
+          "median_wall_ms": 169.014393,
+          "median_rss_kib": 9984,
+          "check": "-2038886114",
+          "runs": [
+            5.7135,
+            5.7032,
+            5.7362
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 5.8634,
+          "median_wall_ms": 172.920244,
+          "median_rss_kib": 13824,
+          "check": "-2038886114",
+          "runs": [
+            5.8634,
+            5.8493,
+            5.8803
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 5.1015,
+          "median_wall_ms": 150.99633,
+          "median_rss_kib": 9216,
+          "check": "-2038886114",
+          "runs": [
+            5.1015,
+            5.0902,
+            5.1202
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 2.9477,
+          "median_wall_ms": 105.901226,
+          "median_rss_kib": 82176,
+          "check": "-2038886114",
+          "runs": [
+            2.9094,
+            2.9477,
+            2.9543
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 2.984,
+          "median_wall_ms": 109.124304,
+          "median_rss_kib": 79872,
+          "check": "-2038886114",
+          "runs": [
+            3.0004,
+            2.9719,
+            2.984
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 1.6405,
+          "median_wall_ms": 77.529503,
+          "median_rss_kib": 53512,
+          "check": "-2038886114",
+          "runs": [
+            1.6624,
+            1.6405,
+            1.6393
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 4.5863,
+          "median_wall_ms": 162.112093,
+          "median_rss_kib": 46080,
+          "check": "-2038886114",
+          "runs": [
+            4.5618,
+            4.5864,
+            4.5863
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 6.84,
+          "median_wall_ms": 201.63951,
+          "median_rss_kib": 12288,
+          "check": "-2038886114",
+          "runs": [
+            6.88,
+            6.76,
+            6.84
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 11.2202,
+          "median_wall_ms": 318.249638,
+          "median_rss_kib": 2304,
+          "check": "-2038886114",
+          "runs": [
+            11.1884,
+            11.6673,
+            11.2202
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 14.64,
+          "median_wall_ms": 415.349435,
+          "median_rss_kib": 4608,
+          "check": "-2038886114",
+          "runs": [
+            14.64,
+            14.6,
+            14.64
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 24.2811,
+          "check": "-2038886114",
+          "runs": [
+            27.6038,
+            24.2811,
+            24.0251
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 7.68,
+          "median_wall_ms": 225.330578,
+          "median_rss_kib": 44548,
+          "check": "-2038886114",
+          "runs": [
+            7.68,
+            7.8,
+            7.68
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 39.72,
+          "median_wall_ms": 1127.387389,
+          "median_rss_kib": 17664,
+          "check": "-2038886114",
+          "runs": [
+            39.72,
+            39.76,
+            39.72
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 748.336631,
+          "runs": [
+            765.0348718333333,
+            748.336631,
+            746.8478186666666
+          ]
+        }
+      }
+    },
+    "server-access-log": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.7126,
+          "median_wall_ms": 28.008798,
+          "median_rss_kib": 10752,
+          "check": "306537848",
+          "runs": [
+            0.7095,
+            0.7126,
+            0.7127
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.6691,
+          "median_wall_ms": 27.923921,
+          "median_rss_kib": 14592,
+          "check": "306537848",
+          "runs": [
+            0.6691,
+            0.6691,
+            1.1436
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.6887,
+          "median_wall_ms": 26.800725,
+          "median_rss_kib": 14592,
+          "check": "306537848",
+          "runs": [
+            0.6973,
+            0.6887,
+            0.682
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 1.2495,
+          "median_wall_ms": 57.376666,
+          "median_rss_kib": 62208,
+          "check": "306537848",
+          "runs": [
+            1.3215,
+            1.2337,
+            1.2495
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 1.2548,
+          "median_wall_ms": 58.334774,
+          "median_rss_kib": 59136,
+          "check": "306537848",
+          "runs": [
+            1.2462,
+            1.3298,
+            1.2548
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 1.4918,
+          "median_wall_ms": 75.727899,
+          "median_rss_kib": 56064,
+          "check": "306537848",
+          "runs": [
+            1.5604,
+            1.4662,
+            1.4918
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 2.1498,
+          "median_wall_ms": 98.065756,
+          "median_rss_kib": 48384,
+          "check": "306537848",
+          "runs": [
+            2.1514,
+            2.1498,
+            2.1484
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 4.16,
+          "median_wall_ms": 129.843942,
+          "median_rss_kib": 19200,
+          "check": "306537848",
+          "runs": [
+            4.32,
+            4.08,
+            4.16
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 5.5629,
+          "median_wall_ms": 165.481741,
+          "median_rss_kib": 3840,
+          "check": "306537848",
+          "runs": [
+            5.6004,
+            5.5197,
+            5.5629
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 5.88,
+          "median_wall_ms": 175.520487,
+          "median_rss_kib": 5376,
+          "check": "306537848",
+          "runs": [
+            5.88,
+            5.72,
+            8.76
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 5.2527,
+          "check": "306537848",
+          "runs": [
+            5.422,
+            5.2527,
+            5.2457
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 5.6,
+          "median_wall_ms": 166.309002,
+          "median_rss_kib": 41472,
+          "check": "306537848",
+          "runs": [
+            5.6,
+            5.68,
+            5.4
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 83.28,
+          "median_wall_ms": 2358.059587,
+          "median_rss_kib": 22272,
+          "check": "306537848",
+          "runs": [
+            83.32,
+            82.88,
+            83.28
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 208.30370583333334,
+          "runs": [
+            211.18359666666666,
+            207.89645983333335,
+            208.30370583333334
+          ]
+        }
+      }
+    },
+    "server-position-feed": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 1.1481,
+          "median_wall_ms": 38.440005,
+          "median_rss_kib": 12288,
+          "check": "-994722320",
+          "runs": [
+            1.1481,
+            1.1386,
+            1.1525
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.8095,
+          "median_wall_ms": 31.566117,
+          "median_rss_kib": 16896,
+          "check": "-994722320",
+          "runs": [
+            0.8349,
+            0.8095,
+            0.8077
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.8191,
+          "median_wall_ms": 29.181889,
+          "median_rss_kib": 11520,
+          "check": "-994722320",
+          "runs": [
+            0.8534,
+            0.8191,
+            0.8178
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 1.8575,
+          "median_wall_ms": 73.347577,
+          "median_rss_kib": 80640,
+          "check": "-994722320",
+          "runs": [
+            1.8575,
+            1.8283,
+            1.8894
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 1.8242,
+          "median_wall_ms": 75.142,
+          "median_rss_kib": 77568,
+          "check": "-994722320",
+          "runs": [
+            1.8187,
+            1.8537,
+            1.8242
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 2.2475,
+          "median_wall_ms": 96.899105,
+          "median_rss_kib": 56064,
+          "check": "-994722320",
+          "runs": [
+            2.2262,
+            2.2475,
+            2.2533
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 3.6522,
+          "median_wall_ms": 137.832842,
+          "median_rss_kib": 52224,
+          "check": "-994722320",
+          "runs": [
+            3.6522,
+            3.6575,
+            3.6199
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 4.32,
+          "median_wall_ms": 133.204596,
+          "median_rss_kib": 16128,
+          "check": "-994722320",
+          "runs": [
+            4.32,
+            4.32,
+            4.36
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 15.5854,
+          "median_wall_ms": 443.308299,
+          "median_rss_kib": 3072,
+          "check": "-994722320",
+          "runs": [
+            15.5296,
+            15.658,
+            15.5854
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 18.48,
+          "median_wall_ms": 522.032806,
+          "median_rss_kib": 6144,
+          "check": "-994722320",
+          "runs": [
+            18.48,
+            17.92,
+            18.48
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 12.2134,
+          "check": "-994722320",
+          "runs": [
+            11.6578,
+            12.2134,
+            12.2708
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 10.12,
+          "median_wall_ms": 293.154444,
+          "median_rss_kib": 42808,
+          "check": "-994722320",
+          "runs": [
+            10.16,
+            9.96,
+            10.12
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 53.04,
+          "median_wall_ms": 1501.366181,
+          "median_rss_kib": 19200,
+          "check": "-994722320",
+          "runs": [
+            53.04,
+            53.08,
+            52.72
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 525.8315053333333,
+          "runs": [
+            527.0161536666667,
+            525.8315053333333,
+            503.8867105
+          ]
+        }
+      }
+    },
+    "node-api-router-json": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.1511,
+          "median_wall_ms": 58.018369,
+          "median_rss_kib": 9984,
+          "check": "69206560",
+          "runs": [
+            2.1141,
+            2.1511,
+            2.1593
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 2.0952,
+          "median_wall_ms": 57.549365,
+          "median_rss_kib": 14592,
+          "check": "69206560",
+          "runs": [
+            2.0952,
+            2.13,
+            2.0943
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 2.0319,
+          "median_wall_ms": 54.36748,
+          "median_rss_kib": 9216,
+          "check": "69206560",
+          "runs": [
+            2.0319,
+            2.0364,
+            2.0284
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 1.7386,
+          "median_wall_ms": 62.939776,
+          "median_rss_kib": 66816,
+          "check": "69206560",
+          "runs": [
+            1.7485,
+            1.7322,
+            1.7386
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 1.7724,
+          "median_wall_ms": 64.961981,
+          "median_rss_kib": 62976,
+          "check": "69206560",
+          "runs": [
+            1.7324,
+            1.7724,
+            2.705
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 2.272,
+          "median_wall_ms": 84.667156,
+          "median_rss_kib": 53760,
+          "check": "69206560",
+          "runs": [
+            2.2587,
+            2.272,
+            2.2954
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 2.7468,
+          "median_wall_ms": 99.134851,
+          "median_rss_kib": 46080,
+          "check": "69206560",
+          "runs": [
+            2.7403,
+            2.7468,
+            2.7477
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 3.35,
+          "median_wall_ms": 87.92734,
+          "median_rss_kib": 13056,
+          "check": "69206560",
+          "runs": [
+            3.35,
+            3.35,
+            3.3
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 6.446,
+          "median_wall_ms": 160.565081,
+          "median_rss_kib": 3840,
+          "check": "69206560",
+          "runs": [
+            6.9847,
+            6.446,
+            6.4347
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 6.65,
+          "median_wall_ms": 164.985085,
+          "median_rss_kib": 4608,
+          "check": "69206560",
+          "runs": [
+            6.6,
+            6.8,
+            6.65
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 5.9942,
+          "check": "69206560",
+          "runs": [
+            6.069,
+            5.9883,
+            5.9942
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 7.5,
+          "median_wall_ms": 183.731912,
+          "median_rss_kib": 41472,
+          "check": "69206560",
+          "runs": [
+            7.5,
+            7.5,
+            7.55
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 43.2,
+          "median_wall_ms": 1026.931666,
+          "median_rss_kib": 23040,
+          "check": "69206560",
+          "runs": [
+            43.2,
+            43.5,
+            43.1
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 198.34475266666666,
+          "runs": [
+            199.25304983333334,
+            198.34475266666666,
+            198.173798
+          ]
+        }
+      }
+    },
+    "node-ssr-template": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 3.8325,
+          "median_wall_ms": 116.46441,
+          "median_rss_kib": 12288,
+          "check": "-2044410624",
+          "runs": [
+            3.8325,
+            3.8011,
+            3.8719
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 3.9294,
+          "median_wall_ms": 119.383491,
+          "median_rss_kib": 15360,
+          "check": "-2044410624",
+          "runs": [
+            4.0088,
+            3.9294,
+            3.9077
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 1.757,
+          "median_wall_ms": 57.136375,
+          "median_rss_kib": 15360,
+          "check": "-2044410624",
+          "runs": [
+            1.757,
+            1.7505,
+            1.7579
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 1.5702,
+          "median_wall_ms": 69.302095,
+          "median_rss_kib": 87552,
+          "check": "-2044410624",
+          "runs": [
+            1.5599,
+            1.5745,
+            1.5702
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 1.5681,
+          "median_wall_ms": 70.527003,
+          "median_rss_kib": 83712,
+          "check": "-2044410624",
+          "runs": [
+            1.606,
+            1.5681,
+            1.566
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 1.0602,
+          "median_wall_ms": 64.80812,
+          "median_rss_kib": 60672,
+          "check": "-2044410624",
+          "runs": [
+            1.0602,
+            1.0399,
+            1.0634
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 6.0357,
+          "median_wall_ms": 203.634674,
+          "median_rss_kib": 52224,
+          "check": "-2044410624",
+          "runs": [
+            5.7531,
+            6.0634,
+            6.0357
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 9.96,
+          "median_wall_ms": 288.465015,
+          "median_rss_kib": 15360,
+          "check": "-2044410624",
+          "runs": [
+            9.96,
+            10.2,
+            9.72
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 13.0148,
+          "median_wall_ms": 371.97104,
+          "median_rss_kib": 3840,
+          "check": "-2044410624",
+          "runs": [
+            13.1967,
+            12.9841,
+            13.0148
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 22.04,
+          "median_wall_ms": 624.557364,
+          "median_rss_kib": 6144,
+          "check": "-2044410624",
+          "runs": [
+            22.28,
+            20.88,
+            22.04
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 63.0351,
+          "check": "-2044410624",
+          "runs": [
+            44.5458,
+            74.0952,
+            63.0351
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 11.08,
+          "median_wall_ms": 318.922319,
+          "median_rss_kib": 42240,
+          "check": "-2044410624",
+          "runs": [
+            11.24,
+            11.08,
+            11.04
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 50.04,
+          "median_wall_ms": 1413.22503,
+          "median_rss_kib": 18432,
+          "check": "-2044410624",
+          "runs": [
+            50.68,
+            50.04,
+            48.28
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 2131.17042,
+          "runs": [
+            2169.8870941666664,
+            2131.17042,
+            1896.0229868333333
+          ]
+        }
+      }
+    },
+    "j1-1shape": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.0489,
+          "median_wall_ms": 51.214988,
+          "median_rss_kib": 6144,
+          "check": "82862080",
+          "runs": [
+            2.0489,
+            2.0461,
+            2.0517
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.5828,
+          "median_wall_ms": 18.126355,
+          "median_rss_kib": 9984,
+          "check": "82862080",
+          "runs": [
+            0.5799,
+            0.5849,
+            0.5828
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.2471,
+          "median_wall_ms": 9.04122,
+          "median_rss_kib": 5376,
+          "check": "82862080",
+          "runs": [
+            0.246,
+            0.2471,
+            0.2479
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 0.2269,
+          "median_wall_ms": 23.793702,
+          "median_rss_kib": 43008,
+          "check": "82862080",
+          "runs": [
+            0.2267,
+            0.2269,
+            0.2269
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 0.2381,
+          "median_wall_ms": 23.467603,
+          "median_rss_kib": 38400,
+          "check": "82862080",
+          "runs": [
+            0.2366,
+            0.2381,
+            0.2382
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 0.1554,
+          "median_wall_ms": 30.851435,
+          "median_rss_kib": 50688,
+          "check": "82862080",
+          "runs": [
+            0.1553,
+            0.1554,
+            0.1555
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 5.1302,
+          "median_wall_ms": 149.500965,
+          "median_rss_kib": 44544,
+          "check": "82862080",
+          "runs": [
+            5.1465,
+            5.1302,
+            5.0299
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 3.55,
+          "median_wall_ms": 88.708001,
+          "median_rss_kib": 9216,
+          "check": "82862080",
+          "runs": [
+            3.55,
+            3.6,
+            3.1
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 8.8552,
+          "median_wall_ms": 210.097164,
+          "median_rss_kib": 3840,
+          "check": "82862080",
+          "runs": [
+            9.0419,
+            8.8552,
+            8.767
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 12.2,
+          "median_wall_ms": 289.272818,
+          "median_rss_kib": 6144,
+          "check": "82862080",
+          "runs": [
+            11.55,
+            12.35,
+            12.2
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 34.5883,
+          "check": "82862080",
+          "runs": [
+            34.7026,
+            33.6804,
+            34.5883
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 5.7,
+          "median_wall_ms": 138.323139,
+          "median_rss_kib": 8448,
+          "check": "82862080",
+          "runs": [
+            5.7,
+            5.65,
+            5.8
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 37.85,
+          "median_wall_ms": 891.90822,
+          "median_rss_kib": 16128,
+          "check": "82862080",
+          "runs": [
+            37.45,
+            38.3,
+            37.85
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 1760.5533686666665,
+          "runs": [
+            1760.5533686666665,
+            1802.1988921666664,
+            1744.5954645
+          ]
+        }
+      }
+    },
+    "j1-4shape": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.1482,
+          "median_wall_ms": 55.582814,
+          "median_rss_kib": 6144,
+          "check": "82862080",
+          "runs": [
+            2.1446,
+            2.1804,
+            2.1482
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 1.0307,
+          "median_wall_ms": 31.819287,
+          "median_rss_kib": 9216,
+          "check": "82862080",
+          "runs": [
+            1.0458,
+            0.6219,
+            1.0307
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.333,
+          "median_wall_ms": 12.389686,
+          "median_rss_kib": 5376,
+          "check": "82862080",
+          "runs": [
+            0.3307,
+            0.333,
+            0.3337
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 0.475,
+          "median_wall_ms": 34.3199,
+          "median_rss_kib": 43008,
+          "check": "82862080",
+          "runs": [
+            0.3629,
+            0.475,
+            0.4904
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 0.4921,
+          "median_wall_ms": 35.673663,
+          "median_rss_kib": 38400,
+          "check": "82862080",
+          "runs": [
+            0.3729,
+            0.4921,
+            0.5231
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 0.5273,
+          "median_wall_ms": 44.807871,
+          "median_rss_kib": 52100,
+          "check": "82862080",
+          "runs": [
+            0.5247,
+            0.5273,
+            0.5449
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 5.8776,
+          "median_wall_ms": 173.153856,
+          "median_rss_kib": 45312,
+          "check": "82862080",
+          "runs": [
+            5.9215,
+            5.7768,
+            5.8776
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 4.45,
+          "median_wall_ms": 110.244496,
+          "median_rss_kib": 9216,
+          "check": "82862080",
+          "runs": [
+            4.45,
+            4.4,
+            4.55
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 8.8578,
+          "median_wall_ms": 211.826269,
+          "median_rss_kib": 3840,
+          "check": "82862080",
+          "runs": [
+            10.3893,
+            8.737,
+            8.8578
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 12.45,
+          "median_wall_ms": 294.917369,
+          "median_rss_kib": 6144,
+          "check": "82862080",
+          "runs": [
+            12.5,
+            12.45,
+            11.8
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 35.7229,
+          "check": "82862080",
+          "runs": [
+            34.9083,
+            35.7229,
+            37.4663
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 6.45,
+          "median_wall_ms": 157.968564,
+          "median_rss_kib": 8448,
+          "check": "82862080",
+          "runs": [
+            6.4,
+            6.55,
+            6.45
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 38.25,
+          "median_wall_ms": 899.82364,
+          "median_rss_kib": 16128,
+          "check": "82862080",
+          "runs": [
+            40.1,
+            38.25,
+            38.1
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 1731.7611914999998,
+          "runs": [
+            1792.5440306666667,
+            1722.9123351666665,
+            1731.7611914999998
+          ]
+        }
+      }
+    },
+    "j3-json-1m": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 4.9091,
+          "median_wall_ms": 68.410256,
+          "median_rss_kib": 17420,
+          "check": "4096",
+          "runs": [
+            4.9091,
+            4.5505,
+            5.0603
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 4.5937,
+          "median_wall_ms": 62.813125,
+          "median_rss_kib": 19960,
+          "check": "4096",
+          "runs": [
+            4.4767,
+            4.9515,
+            4.5937
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 5.1045,
+          "median_wall_ms": 65.630274,
+          "median_rss_kib": 17488,
+          "check": "4096",
+          "runs": [
+            4.6409,
+            5.1045,
+            6.7064
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 5.8357,
+          "median_wall_ms": 115.866203,
+          "median_rss_kib": 57600,
+          "check": "4096",
+          "runs": [
+            5.9062,
+            5.5068,
+            5.8357
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 5.362,
+          "median_wall_ms": 101.127742,
+          "median_rss_kib": 54528,
+          "check": "4096",
+          "runs": [
+            5.362,
+            6.1135,
+            5.2621
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 9.5048,
+          "median_wall_ms": 172.221115,
+          "median_rss_kib": 57992,
+          "check": "4096",
+          "runs": [
+            9.5048,
+            9.9256,
+            8.8502
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 9.2395,
+          "median_wall_ms": 179.014502,
+          "median_rss_kib": 54336,
+          "check": "4096",
+          "runs": [
+            9.2395,
+            9.9691,
+            9.1461
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 9.375,
+          "median_wall_ms": 135.84553,
+          "median_rss_kib": 21428,
+          "check": "4096",
+          "runs": [
+            9.375,
+            9.375,
+            9.25
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 32.6412,
+          "median_wall_ms": 415.622025,
+          "median_rss_kib": 10744,
+          "check": "4096",
+          "runs": [
+            32.6412,
+            36.8508,
+            32.3185
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 28.5,
+          "median_wall_ms": 362.666153,
+          "median_rss_kib": 17340,
+          "check": "4096",
+          "runs": [
+            27.625,
+            28.5,
+            28.5
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 6.2589,
+          "check": "4096",
+          "runs": [
+            6.2183,
+            6.2618,
+            6.2589
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 35.25,
+          "median_wall_ms": 422.813998,
+          "median_rss_kib": 76032,
+          "check": "4096",
+          "runs": [
+            35,
+            35.25,
+            36.25
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 187.25,
+          "median_wall_ms": 2193.646781,
+          "median_rss_kib": 71424,
+          "check": "4096",
+          "runs": [
+            176.875,
+            189.375,
+            187.25
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 259.9521745,
+          "runs": [
+            286.45683183333335,
+            256.56281133333334,
+            259.9521745
+          ]
+        }
+      }
+    },
+    "j4-schema": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 8.5851,
+          "median_wall_ms": 219.783892,
+          "median_rss_kib": 10752,
+          "check": "1000050040000",
+          "runs": [
+            11.9624,
+            8.5851,
+            7.5402
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 4.7892,
+          "median_wall_ms": 120.036562,
+          "median_rss_kib": 16128,
+          "check": "1000050040000",
+          "runs": [
+            6.9169,
+            4.7892,
+            4.0732
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 4.9249,
+          "median_wall_ms": 122.345017,
+          "median_rss_kib": 9984,
+          "check": "1000050040000",
+          "runs": [
+            4.9298,
+            4.9214,
+            4.9249
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 1.7188,
+          "median_wall_ms": 74.652625,
+          "median_rss_kib": 79872,
+          "check": "1000050040000",
+          "runs": [
+            1.7511,
+            1.6957,
+            1.7188
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 1.7043,
+          "median_wall_ms": 74.013997,
+          "median_rss_kib": 76032,
+          "check": "1000050040000",
+          "runs": [
+            1.7149,
+            1.6788,
+            1.7043
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 2.5232,
+          "median_wall_ms": 96.527278,
+          "median_rss_kib": 59904,
+          "check": "1000050040000",
+          "runs": [
+            2.5357,
+            2.4894,
+            2.5232
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 8.8442,
+          "median_wall_ms": 245.343494,
+          "median_rss_kib": 52992,
+          "check": "1000050040000",
+          "runs": [
+            8.5804,
+            8.8442,
+            9.0049
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 16.1,
+          "median_wall_ms": 382.481484,
+          "median_rss_kib": 14592,
+          "check": "1000050040000",
+          "runs": [
+            15.75,
+            16.1,
+            19.75
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 30.6644,
+          "median_wall_ms": 717.05953,
+          "median_rss_kib": 6144,
+          "check": "1000050040000",
+          "runs": [
+            30.6644,
+            29.4139,
+            31.5645
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 34.15,
+          "median_wall_ms": 803.529432,
+          "median_rss_kib": 9984,
+          "check": "1000050040000",
+          "runs": [
+            34.15,
+            33.65,
+            34.5
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 80.0603,
+          "check": "1000050040000",
+          "runs": [
+            80.1893,
+            80.0603,
+            79.8588
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 26.1,
+          "median_wall_ms": 622.767568,
+          "median_rss_kib": 132848,
+          "check": "1000050040000",
+          "runs": [
+            26.1,
+            26.05,
+            29.25
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 138.1,
+          "median_wall_ms": 3401.083034,
+          "median_rss_kib": 22272,
+          "check": "1000050040000",
+          "runs": [
+            138.1,
+            167.8,
+            135.65
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 2569.805622833333,
+          "runs": [
+            2569.805622833333,
+            2547.0865713333333,
+            4148.359672333333
+          ]
+        }
+      }
+    },
+    "j6-marked": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.2507,
+          "median_wall_ms": 11.250005,
+          "median_rss_kib": 9108,
+          "check": "73179",
+          "runs": [
+            0.2489,
+            0.2507,
+            0.254
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 0.2508,
+          "median_wall_ms": 11.986681,
+          "median_rss_kib": 10752,
+          "check": "73179",
+          "runs": [
+            0.2578,
+            0.2508,
+            0.2492
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.2675,
+          "median_wall_ms": 11.749375,
+          "median_rss_kib": 7680,
+          "check": "73179",
+          "runs": [
+            0.2676,
+            0.2667,
+            0.2675
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 0.6594,
+          "median_wall_ms": 37.09791,
+          "median_rss_kib": 50688,
+          "check": "73179",
+          "runs": [
+            0.6594,
+            1.0198,
+            0.6578
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 0.679,
+          "median_wall_ms": 39.760667,
+          "median_rss_kib": 46848,
+          "check": "73179",
+          "runs": [
+            0.6947,
+            0.6681,
+            0.679
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 0.5302,
+          "median_wall_ms": 42.120879,
+          "median_rss_kib": 48384,
+          "check": "73179",
+          "runs": [
+            0.5302,
+            0.5532,
+            0.5256
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 0.649,
+          "median_wall_ms": 47.50531,
+          "median_rss_kib": 48384,
+          "check": "73179",
+          "runs": [
+            0.6562,
+            0.649,
+            0.6479
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 2.2,
+          "median_wall_ms": 61.115978,
+          "median_rss_kib": 14592,
+          "check": "73179",
+          "runs": [
+            3.35,
+            2.2,
+            2.1
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 4.1928,
+          "median_wall_ms": 102.195484,
+          "median_rss_kib": 3840,
+          "check": "73179",
+          "runs": [
+            4.1928,
+            4.0075,
+            5.669
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 3.3,
+          "median_wall_ms": 81.423338,
+          "median_rss_kib": 5376,
+          "check": "73179",
+          "runs": [
+            3.3,
+            3.3,
+            3.25
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 6.7823,
+          "check": "73179",
+          "runs": [
+            6.9144,
+            6.0893,
+            6.7823
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 1.9,
+          "median_wall_ms": 49.83686,
+          "median_rss_kib": 41472,
+          "check": "73179",
+          "runs": [
+            1.9,
+            1.8,
+            1.9
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 6.6,
+          "median_wall_ms": 167.201923,
+          "median_rss_kib": 19968,
+          "check": "73179",
+          "runs": [
+            6.6,
+            6.55,
+            7
+          ]
+        },
+        "jillclimb": {
+          "ok": true,
+          "median_ms": 76.83308383333333,
+          "runs": [
+            76.83308383333333,
+            96.61627016666665,
+            57.91566316666667
+          ]
+        }
+      }
+    },
+    "j7-u8-16m": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 153.5816,
+          "median_wall_ms": 1685.773407,
+          "median_rss_kib": 37292,
+          "check": "50331652",
+          "runs": [
+            153.5816,
+            159.5064,
+            148.9664
+          ]
+        },
+        "ibex3-jit": {
+          "ok": true,
+          "median_ms": 4.695,
+          "median_wall_ms": 61.926325,
+          "median_rss_kib": 45328,
+          "check": "50331652",
+          "runs": [
+            8.9491,
+            4.695,
+            2.7167
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 5.7241,
+          "median_wall_ms": 71.322718,
+          "median_rss_kib": 37896,
+          "check": "50331652",
+          "runs": [
+            5.6681,
+            5.7241,
+            6.0242
+          ]
+        },
+        "bun": {
+          "ok": true,
+          "median_ms": 14.9747,
+          "median_wall_ms": 195.875728,
+          "median_rss_kib": 138980,
+          "check": "50331652",
+          "runs": [
+            15.0119,
+            14.9747,
+            14.9513
+          ]
+        },
+        "bun-aot": {
+          "ok": true,
+          "median_ms": 14.7975,
+          "median_wall_ms": 200.006528,
+          "median_rss_kib": 134860,
+          "check": "50331652",
+          "runs": [
+            15.0372,
+            14.7975,
+            14.6552
+          ]
+        },
+        "node-v8": {
+          "ok": true,
+          "median_ms": 20.624,
+          "median_wall_ms": 275.346866,
+          "median_rss_kib": 149256,
+          "check": "50331652",
+          "runs": [
+            21.4454,
+            20.624,
+            19.5627
+          ]
+        },
+        "node-v8-jitless": {
+          "ok": true,
+          "median_ms": 592.847,
+          "median_wall_ms": 6299.376304,
+          "median_rss_kib": 142336,
+          "check": "50331652",
+          "runs": [
+            592.847,
+            432.8405,
+            599.2766
+          ]
+        },
+        "hermes": {
+          "ok": true,
+          "median_ms": 738.125,
+          "median_wall_ms": 7954.233258,
+          "median_rss_kib": 41472,
+          "check": "50331652",
+          "runs": [
+            738.125,
+            742.5,
+            655.625
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 918.3954,
+          "median_wall_ms": 10135.068199,
+          "median_rss_kib": 18432,
+          "check": "50331652",
+          "runs": [
+            918.3954,
+            940.4986,
+            896.4845
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 1279.25,
+          "median_wall_ms": 14132.809985,
+          "median_rss_kib": 20332,
+          "check": "50331652",
+          "runs": [
+            1279.25,
+            1267,
+            1281
+          ]
+        },
+        "lumen-bytecode": {
+          "ok": true,
+          "median_ms": 3002.7451,
+          "check": "50331652",
+          "runs": [
+            2891.1828,
+            3002.7451,
+            3376.075
+          ]
+        },
+        "brimstone": {
+          "ok": true,
+          "median_ms": 1069.375,
+          "median_wall_ms": 11800.906234,
+          "median_rss_kib": 122192,
+          "check": "50331652",
+          "runs": [
+            995.25,
+            1069.375,
+            1216.625
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 8971,
+          "median_wall_ms": 98186.87364,
+          "median_rss_kib": 49152,
+          "check": "50331652",
+          "runs": [
+            10756,
+            8441.875,
+            8971
+          ]
+        },
+        "jillclimb": {
+          "ok": false,
+          "error": "exit null: "
+        }
+      }
+    }
+  }
+}

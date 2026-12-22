@@ -1,0 +1,1222 @@
+{
+  "platform": "ios-arm64",
+  "host": "iOS 27.3 ARM64 (iPhone 17 Pro Simulator on Apple M5 Pro, JIT-less)",
+  "timestamp": "2026-12-22T20:20:53.468Z",
+  "samples": 3,
+  "engines": [
+    {
+      "id": "ibex3-interp",
+      "label": "Ibex3 (Interpreter / JIT-less)",
+      "category": "ibex",
+      "jit": false,
+      "aot": false,
+      "binBytes": 4046464,
+      "version": "origin/main 0f32e15"
+    },
+    {
+      "id": "ibex3-aot",
+      "label": "Ibex3 (Native AOT)",
+      "category": "ibex",
+      "jit": false,
+      "aot": true,
+      "binBytes": 11720472,
+      "version": "origin/main 0f32e15"
+    },
+    {
+      "id": "quickjs-ng",
+      "label": "QuickJS-ng",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 1194960,
+      "version": "664effe"
+    },
+    {
+      "id": "primjs",
+      "label": "PrimJS (Lynx)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 1298480,
+      "version": "6adcf08"
+    },
+    {
+      "id": "boa",
+      "label": "Boa (Rust)",
+      "category": "jitless",
+      "jit": false,
+      "aot": false,
+      "binBytes": 30044240,
+      "version": "a16783b"
+    }
+  ],
+  "v8_v7": {
+    "ibex3-interp": {
+      "ok": true,
+      "median": {
+        "Richards": 6414,
+        "DeltaBlue": 7286,
+        "Crypto": 4513,
+        "RayTrace": 22207,
+        "EarleyBoyer": 23708,
+        "RegExp": 25911,
+        "Splay": 25213,
+        "NavierStokes": 8522,
+        "Score": 12553,
+        "wall_ms": 20389.452959
+      },
+      "runs": [
+        {
+          "Richards": 6333,
+          "DeltaBlue": 7418,
+          "Crypto": 4538,
+          "RayTrace": 22207,
+          "EarleyBoyer": 23708,
+          "RegExp": 26639,
+          "Splay": 25213,
+          "NavierStokes": 8442,
+          "Score": 12603,
+          "wall_ms": 20389.452959
+        },
+        {
+          "Richards": 6436,
+          "DeltaBlue": 7286,
+          "Crypto": 4507,
+          "RayTrace": 22325,
+          "EarleyBoyer": 23621,
+          "RegExp": 25911,
+          "Splay": 25050,
+          "NavierStokes": 8522,
+          "Score": 12553,
+          "wall_ms": 20392.048209
+        },
+        {
+          "Richards": 6414,
+          "DeltaBlue": 7266,
+          "Crypto": 4513,
+          "RayTrace": 21978,
+          "EarleyBoyer": 23971,
+          "RegExp": 25325,
+          "Splay": 25360,
+          "NavierStokes": 8573,
+          "Score": 12537,
+          "wall_ms": 20372.856083
+        }
+      ]
+    },
+    "quickjs-ng": {
+      "ok": true,
+      "median": {
+        "Richards": 1839,
+        "DeltaBlue": 1752,
+        "Crypto": 2722,
+        "RayTrace": 3883,
+        "EarleyBoyer": 5425,
+        "RegExp": 989,
+        "Splay": 8271,
+        "NavierStokes": 5020,
+        "Score": 3051,
+        "wall_ms": 24772.913583
+      },
+      "runs": [
+        {
+          "Richards": 1843,
+          "DeltaBlue": 1742,
+          "Crypto": 2722,
+          "RayTrace": 3902,
+          "EarleyBoyer": 5478,
+          "RegExp": 989,
+          "Splay": 8271,
+          "NavierStokes": 5041,
+          "Score": 3061,
+          "wall_ms": 24771.273917
+        },
+        {
+          "Richards": 1839,
+          "DeltaBlue": 1752,
+          "Crypto": 2702,
+          "RayTrace": 3883,
+          "EarleyBoyer": 5382,
+          "RegExp": 985,
+          "Splay": 8247,
+          "NavierStokes": 5020,
+          "Score": 3046,
+          "wall_ms": 24772.913583
+        },
+        {
+          "Richards": 1813,
+          "DeltaBlue": 1753,
+          "Crypto": 2751,
+          "RayTrace": 3784,
+          "EarleyBoyer": 5425,
+          "RegExp": 1001,
+          "Splay": 8328,
+          "NavierStokes": 5016,
+          "Score": 3051,
+          "wall_ms": 24956.259375
+        }
+      ]
+    },
+    "primjs": {
+      "ok": true,
+      "median": {
+        "Richards": 1217,
+        "DeltaBlue": 1402,
+        "Crypto": 1288,
+        "RayTrace": 1587,
+        "EarleyBoyer": 2785,
+        "RegExp": 1042,
+        "Splay": 3126,
+        "NavierStokes": 1879,
+        "Score": 1664,
+        "wall_ms": 30364.452
+      },
+      "runs": [
+        {
+          "Richards": 1203,
+          "DeltaBlue": 1386,
+          "Crypto": 1281,
+          "RayTrace": 1532,
+          "EarleyBoyer": 2789,
+          "RegExp": 1046,
+          "Splay": 3126,
+          "NavierStokes": 1880,
+          "Score": 1654,
+          "wall_ms": 30419.815875
+        },
+        {
+          "Richards": 1233,
+          "DeltaBlue": 1424,
+          "Crypto": 1288,
+          "RayTrace": 1604,
+          "EarleyBoyer": 2759,
+          "RegExp": 1009,
+          "Splay": 3094,
+          "NavierStokes": 1879,
+          "Score": 1664,
+          "wall_ms": 30325.432583
+        },
+        {
+          "Richards": 1217,
+          "DeltaBlue": 1402,
+          "Crypto": 1290,
+          "RayTrace": 1587,
+          "EarleyBoyer": 2785,
+          "RegExp": 1042,
+          "Splay": 3194,
+          "NavierStokes": 1872,
+          "Score": 1670,
+          "wall_ms": 30364.452
+        }
+      ]
+    },
+    "boa": {
+      "ok": true,
+      "median": {
+        "Richards": 400,
+        "DeltaBlue": 388,
+        "Crypto": 562,
+        "RayTrace": 721,
+        "EarleyBoyer": 891,
+        "RegExp": 121,
+        "Splay": 1734,
+        "NavierStokes": 999,
+        "Score": 573,
+        "wall_ms": 69978.012125
+      },
+      "runs": [
+        {
+          "Richards": 415,
+          "DeltaBlue": 388,
+          "Crypto": 567,
+          "RayTrace": 721,
+          "EarleyBoyer": 886,
+          "RegExp": 121,
+          "Splay": 1554,
+          "NavierStokes": 1004,
+          "Score": 569,
+          "wall_ms": 70139.299292
+        },
+        {
+          "Richards": 400,
+          "DeltaBlue": 384,
+          "Crypto": 562,
+          "RayTrace": 734,
+          "EarleyBoyer": 892,
+          "RegExp": 121,
+          "Splay": 1760,
+          "NavierStokes": 999,
+          "Score": 576,
+          "wall_ms": 69850.091541
+        },
+        {
+          "Richards": 390,
+          "DeltaBlue": 410,
+          "Crypto": 560,
+          "RayTrace": 721,
+          "EarleyBoyer": 891,
+          "RegExp": 120,
+          "Splay": 1734,
+          "NavierStokes": 975,
+          "Score": 573,
+          "wall_ms": 69978.012125
+        }
+      ]
+    },
+    "ibex3-aot": {
+      "ok": true,
+      "median": {
+        "Richards": 7523,
+        "DeltaBlue": 8456,
+        "Crypto": 49421,
+        "RayTrace": 14475,
+        "EarleyBoyer": 31987,
+        "RegExp": 31580,
+        "Splay": 50443,
+        "NavierStokes": 206870,
+        "Score": 28885,
+        "wall_ms": 20326.024709
+      },
+      "runs": [
+        {
+          "Richards": 7565,
+          "DeltaBlue": 8602,
+          "Crypto": 49391,
+          "RayTrace": 14475,
+          "EarleyBoyer": 31987,
+          "RegExp": 31580,
+          "Splay": 50443,
+          "NavierStokes": 207612,
+          "Score": 28941,
+          "wall_ms": 20400.826417
+        },
+        {
+          "Richards": 7523,
+          "DeltaBlue": 8456,
+          "Crypto": 49516,
+          "RayTrace": 14534,
+          "EarleyBoyer": 32089,
+          "RegExp": 31611,
+          "Splay": 50443,
+          "NavierStokes": 206870,
+          "Score": 28885,
+          "wall_ms": 20326.024709
+        },
+        {
+          "Richards": 7286,
+          "DeltaBlue": 8450,
+          "Crypto": 49421,
+          "RayTrace": 14415,
+          "EarleyBoyer": 31823,
+          "RegExp": 31216,
+          "Splay": 50443,
+          "NavierStokes": 206721,
+          "Score": 28653,
+          "wall_ms": 20323.648542
+        }
+      ]
+    }
+  },
+  "workloads": {
+    "exact3-shop-page": {
+      "suite": "exact",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.1333,
+          "median_wall_ms": 244.165,
+          "check": "1834000098",
+          "runs": [
+            0.1274,
+            0.1411,
+            0.1333
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 0.8294,
+          "median_wall_ms": 258.232791,
+          "check": "1834000098",
+          "runs": [
+            0.8303,
+            0.8294,
+            0.8261
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 1.4,
+          "median_wall_ms": 279.004916,
+          "check": "1834000098",
+          "runs": [
+            1.4,
+            1.4,
+            1.44
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 5.12,
+          "median_wall_ms": 395.46025,
+          "check": "1834000098",
+          "runs": [
+            5.12,
+            5.04,
+            5.12
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.1124,
+          "median_wall_ms": 250.3925,
+          "check": "1834000098",
+          "runs": [
+            0.113,
+            0.1124,
+            0.1118
+          ]
+        }
+      }
+    },
+    "exact3-ui-reconcile": {
+      "suite": "exact",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 1.3824,
+          "median_wall_ms": 279.293583,
+          "check": "-240866684",
+          "runs": [
+            1.3824,
+            1.3927,
+            1.3527
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 7.3104,
+          "median_wall_ms": 450.371417,
+          "check": "-240866684",
+          "runs": [
+            7.3104,
+            7.2726,
+            7.3345
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 16.56,
+          "median_wall_ms": 709.659333,
+          "check": "-240866684",
+          "runs": [
+            16.56,
+            17,
+            16.16
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 27,
+          "median_wall_ms": 1004.065042,
+          "check": "-240866684",
+          "runs": [
+            27,
+            26.76,
+            27.04
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 1.1768,
+          "median_wall_ms": 305.14,
+          "check": "-240866684",
+          "runs": [
+            1.1666,
+            1.1814,
+            1.1768
+          ]
+        }
+      }
+    },
+    "rn-bridge-styles": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 1.1417,
+          "median_wall_ms": 265.117959,
+          "check": "-1636085280",
+          "runs": [
+            1.1417,
+            1.1426,
+            1.1394
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 6.326,
+          "median_wall_ms": 413.289292,
+          "check": "-1636085280",
+          "runs": [
+            6.5814,
+            6.2965,
+            6.326
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 9.56,
+          "median_wall_ms": 503.13975,
+          "check": "-1636085280",
+          "runs": [
+            9.48,
+            9.56,
+            9.76
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 35.64,
+          "median_wall_ms": 1246.048709,
+          "check": "-1636085280",
+          "runs": [
+            35.64,
+            35.68,
+            35.32
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 1.0532,
+          "median_wall_ms": 283.362125,
+          "check": "-1636085280",
+          "runs": [
+            1.0532,
+            1.0507,
+            1.0592
+          ]
+        }
+      }
+    },
+    "rn-virtualized-list": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.1685,
+          "median_wall_ms": 240.430875,
+          "check": "1330282902",
+          "runs": [
+            0.1825,
+            0.1685,
+            0.1678
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 0.7056,
+          "median_wall_ms": 256.686542,
+          "check": "1330282902",
+          "runs": [
+            0.6607,
+            0.895,
+            0.7056
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 1.56,
+          "median_wall_ms": 290.330459,
+          "check": "1330282902",
+          "runs": [
+            1.6,
+            1.56,
+            1.56
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 3.32,
+          "median_wall_ms": 348.591125,
+          "check": "1330282902",
+          "runs": [
+            3.32,
+            3.36,
+            3.28
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.1307,
+          "median_wall_ms": 247.415625,
+          "check": "1330282902",
+          "runs": [
+            0.1307,
+            0.1354,
+            0.1295
+          ]
+        }
+      }
+    },
+    "rn-expo-router": {
+      "suite": "rn",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.1413,
+          "median_wall_ms": 303.520916,
+          "check": "-2038886114",
+          "runs": [
+            2.1539,
+            2.1413,
+            2.0016
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 5.0734,
+          "median_wall_ms": 385.860542,
+          "check": "-2038886114",
+          "runs": [
+            4.955,
+            5.0734,
+            5.09
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 9.96,
+          "median_wall_ms": 523.39,
+          "check": "-2038886114",
+          "runs": [
+            9.72,
+            9.96,
+            10.04
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 22.12,
+          "median_wall_ms": 866.910459,
+          "check": "-2038886114",
+          "runs": [
+            22.44,
+            22.12,
+            21.88
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 1.744,
+          "median_wall_ms": 313.712708,
+          "check": "-2038886114",
+          "runs": [
+            1.7474,
+            1.731,
+            1.744
+          ]
+        }
+      }
+    },
+    "server-access-log": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.2701,
+          "median_wall_ms": 236.839708,
+          "check": "306537848",
+          "runs": [
+            0.267,
+            0.2701,
+            0.2711
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 2.4348,
+          "median_wall_ms": 316.756,
+          "check": "306537848",
+          "runs": [
+            2.4264,
+            2.5636,
+            2.4348
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 3.72,
+          "median_wall_ms": 351.155542,
+          "check": "306537848",
+          "runs": [
+            3.8,
+            3.72,
+            3.68
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 56,
+          "median_wall_ms": 1821.163792,
+          "check": "306537848",
+          "runs": [
+            56.24,
+            56,
+            55.48
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.2678,
+          "median_wall_ms": 254.036792,
+          "check": "306537848",
+          "runs": [
+            0.2681,
+            0.2673,
+            0.2678
+          ]
+        }
+      }
+    },
+    "server-position-feed": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.4613,
+          "median_wall_ms": 241.020417,
+          "check": "-994722320",
+          "runs": [
+            0.4609,
+            0.4613,
+            0.4614
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 7.7768,
+          "median_wall_ms": 465.812334,
+          "check": "-994722320",
+          "runs": [
+            7.7768,
+            7.7011,
+            8.1319
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 11.04,
+          "median_wall_ms": 562.596958,
+          "check": "-994722320",
+          "runs": [
+            11.04,
+            11,
+            11.56
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 29.32,
+          "median_wall_ms": 1077.494583,
+          "check": "-994722320",
+          "runs": [
+            29.32,
+            28.6,
+            30.32
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.4489,
+          "median_wall_ms": 268.971375,
+          "check": "-994722320",
+          "runs": [
+            0.4369,
+            0.4489,
+            0.4697
+          ]
+        }
+      }
+    },
+    "node-api-router-json": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.8352,
+          "median_wall_ms": 255.573209,
+          "check": "69206560",
+          "runs": [
+            0.8359,
+            0.8331,
+            0.8352
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 3.1064,
+          "median_wall_ms": 317.811,
+          "check": "69206560",
+          "runs": [
+            3.0608,
+            3.1064,
+            3.1292
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 4.6,
+          "median_wall_ms": 354.022208,
+          "check": "69206560",
+          "runs": [
+            4.6,
+            4.65,
+            4.6
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 22.8,
+          "median_wall_ms": 782.289875,
+          "check": "69206560",
+          "runs": [
+            22.8,
+            22.8,
+            23.05
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.775,
+          "median_wall_ms": 269.545292,
+          "check": "69206560",
+          "runs": [
+            0.775,
+            0.775,
+            0.7616
+          ]
+        }
+      }
+    },
+    "node-ssr-template": {
+      "suite": "node",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 1.5928,
+          "median_wall_ms": 284.946709,
+          "check": "-2044410624",
+          "runs": [
+            1.6299,
+            1.5704,
+            1.5928
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 5.3148,
+          "median_wall_ms": 394.54125,
+          "check": "-2044410624",
+          "runs": [
+            5.3148,
+            5.1661,
+            5.3473
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 10.8,
+          "median_wall_ms": 548.358834,
+          "check": "-2044410624",
+          "runs": [
+            10.8,
+            10.68,
+            10.88
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 26.4,
+          "median_wall_ms": 989.904416,
+          "check": "-2044410624",
+          "runs": [
+            26.36,
+            26.56,
+            26.4
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.7571,
+          "median_wall_ms": 278.45375,
+          "check": "-2044410624",
+          "runs": [
+            0.753,
+            0.7571,
+            0.7871
+          ]
+        }
+      }
+    },
+    "j1-1shape": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.6812,
+          "median_wall_ms": 243.19075,
+          "check": "82862080",
+          "runs": [
+            0.6812,
+            0.688,
+            0.675
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 3.0332,
+          "median_wall_ms": 312.362708,
+          "check": "82862080",
+          "runs": [
+            3.0332,
+            3.0181,
+            3.0418
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 7.15,
+          "median_wall_ms": 406.443542,
+          "check": "82862080",
+          "runs": [
+            7.15,
+            7.05,
+            7.25
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 18.4,
+          "median_wall_ms": 670.304041,
+          "check": "82862080",
+          "runs": [
+            18.4,
+            18.05,
+            19.15
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.1268,
+          "median_wall_ms": 249.449542,
+          "check": "82862080",
+          "runs": [
+            0.1268,
+            0.127,
+            0.1267
+          ]
+        }
+      }
+    },
+    "j1-4shape": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.7812,
+          "median_wall_ms": 244.303542,
+          "check": "82862080",
+          "runs": [
+            0.7876,
+            0.7795,
+            0.7812
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 3.4492,
+          "median_wall_ms": 323.85625,
+          "check": "82862080",
+          "runs": [
+            3.1428,
+            3.4492,
+            3.8541
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 7.2,
+          "median_wall_ms": 411.892,
+          "check": "82862080",
+          "runs": [
+            7.2,
+            7.15,
+            7.4
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 19.15,
+          "median_wall_ms": 690.06225,
+          "check": "82862080",
+          "runs": [
+            19.95,
+            19.15,
+            19.15
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.1789,
+          "median_wall_ms": 252.64375,
+          "check": "82862080",
+          "runs": [
+            0.1805,
+            0.1788,
+            0.1789
+          ]
+        }
+      }
+    },
+    "j3-json-1m": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.8556,
+          "median_wall_ms": 237.020333,
+          "check": "4096",
+          "runs": [
+            0.8667,
+            0.8551,
+            0.8556
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 7.0854,
+          "median_wall_ms": 329.947833,
+          "check": "4096",
+          "runs": [
+            6.9395,
+            7.247,
+            7.0854
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 8.375,
+          "median_wall_ms": 347.104541,
+          "check": "4096",
+          "runs": [
+            8.375,
+            8.25,
+            8.5
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 49.875,
+          "median_wall_ms": 817.58775,
+          "check": "4096",
+          "runs": [
+            49.375,
+            50,
+            49.875
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.8115,
+          "median_wall_ms": 260.183375,
+          "check": "4096",
+          "runs": [
+            0.8115,
+            0.8174,
+            0.7886
+          ]
+        }
+      }
+    },
+    "j4-schema": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 2.4611,
+          "median_wall_ms": 300.132792,
+          "check": "1000050040000",
+          "runs": [
+            2.4518,
+            2.5138,
+            2.4611
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 13.5549,
+          "median_wall_ms": 559.83625,
+          "check": "1000050040000",
+          "runs": [
+            13.693,
+            13.0166,
+            13.5549
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 27.5,
+          "median_wall_ms": 883.027375,
+          "check": "1000050040000",
+          "runs": [
+            27.5,
+            27.5,
+            27.3
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 55.15,
+          "median_wall_ms": 1529.970459,
+          "check": "1000050040000",
+          "runs": [
+            54.9,
+            55.15,
+            55.55
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 2.5515,
+          "median_wall_ms": 331.494208,
+          "check": "1000050040000",
+          "runs": [
+            2.5525,
+            2.5515,
+            2.4803
+          ]
+        }
+      }
+    },
+    "j6-marked": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 0.1239,
+          "median_wall_ms": 227.30475,
+          "check": "73179",
+          "runs": [
+            0.1244,
+            0.1239,
+            0.1234
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 1.8465,
+          "median_wall_ms": 282.294292,
+          "check": "73179",
+          "runs": [
+            1.8674,
+            1.8463,
+            1.8465
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 2,
+          "median_wall_ms": 290.146875,
+          "check": "73179",
+          "runs": [
+            2,
+            2,
+            1.95
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 3.2,
+          "median_wall_ms": 319.643334,
+          "check": "73179",
+          "runs": [
+            3.2,
+            3.25,
+            3.2
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 0.1152,
+          "median_wall_ms": 245.726666,
+          "check": "73179",
+          "runs": [
+            0.1195,
+            0.1152,
+            0.1147
+          ]
+        }
+      }
+    },
+    "j7-u8-16m": {
+      "suite": "broader",
+      "engines": {
+        "ibex3-interp": {
+          "ok": true,
+          "median_ms": 11.8926,
+          "median_wall_ms": 372.534208,
+          "check": "50331652",
+          "runs": [
+            11.7537,
+            11.8926,
+            11.9469
+          ]
+        },
+        "quickjs-ng": {
+          "ok": true,
+          "median_ms": 372.793,
+          "median_wall_ms": 4312.862542,
+          "check": "50331652",
+          "runs": [
+            363.8048,
+            372.793,
+            375.1115
+          ]
+        },
+        "primjs": {
+          "ok": true,
+          "median_ms": 691.625,
+          "median_wall_ms": 7806.109083,
+          "check": "50331652",
+          "runs": [
+            683.5,
+            691.625,
+            693
+          ]
+        },
+        "boa": {
+          "ok": true,
+          "median_ms": 4563.75,
+          "median_wall_ms": 50345.345917,
+          "check": "50331652",
+          "runs": [
+            4531.875,
+            4593.875,
+            4563.75
+          ]
+        },
+        "ibex3-aot": {
+          "ok": true,
+          "median_ms": 1.4706,
+          "median_wall_ms": 273.103584,
+          "check": "50331652",
+          "runs": [
+            1.4653,
+            1.4706,
+            1.5072
+          ]
+        }
+      }
+    }
+  }
+}
