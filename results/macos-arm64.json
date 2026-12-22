@@ -69,12 +69,12 @@
     },
     {
       "id": "bun-aot",
-      "label": "Bun AOT (--compile)",
+      "label": "One Bun 1.5 AOT (--compile --aot)",
       "category": "aot",
-      "jit": true,
+      "jit": false,
       "aot": true,
-      "binBytes": 88661024,
-      "version": null
+      "binBytes": 135742162,
+      "version": "one/bun-1.5.0"
     },
     {
       "id": "node-v8",
@@ -1311,14 +1311,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.1868,
-          "median_wall_ms": 15.168458,
-          "median_rss_kib": 31072,
+          "median_ms": 0.2423,
+          "median_wall_ms": 20.870916,
+          "median_rss_kib": 30432,
           "check": "1834000098",
           "runs": [
-            0.3774,
-            0.1868,
-            0.1685
+            0.351,
+            0.2423,
+            0.1858
           ]
         },
         "node-v8": {
@@ -1549,14 +1549,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.8071,
-          "median_wall_ms": 34.005875,
-          "median_rss_kib": 41600,
+          "median_ms": 0.835,
+          "median_wall_ms": 36.736292,
+          "median_rss_kib": 31632,
           "check": "-240866684",
           "runs": [
-            1.4245,
-            0.8071,
-            0.7715
+            1.3424,
+            0.835,
+            0.7817
           ]
         },
         "node-v8": {
@@ -1787,14 +1787,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.6488,
-          "median_wall_ms": 29.770334,
-          "median_rss_kib": 36704,
+          "median_ms": 0.5377,
+          "median_wall_ms": 28.24725,
+          "median_rss_kib": 32176,
           "check": "-1636085280",
           "runs": [
-            1.107,
-            0.6488,
-            0.5494
+            0.8707,
+            0.5377,
+            0.4219
           ]
         },
         "node-v8": {
@@ -2025,14 +2025,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.0994,
-          "median_wall_ms": 17.742,
-          "median_rss_kib": 27120,
+          "median_ms": 0.0689,
+          "median_wall_ms": 17.522,
+          "median_rss_kib": 21776,
           "check": "1330282902",
           "runs": [
-            0.1884,
-            0.0994,
-            0.0802
+            0.0945,
+            0.0689,
+            0.0522
           ]
         },
         "node-v8": {
@@ -2263,14 +2263,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.7003,
-          "median_wall_ms": 30.859125,
-          "median_rss_kib": 36496,
+          "median_ms": 0.3965,
+          "median_wall_ms": 24.961625,
+          "median_rss_kib": 27616,
           "check": "-2038886114",
           "runs": [
-            1.1985,
-            0.7003,
-            0.6102
+            0.6151,
+            0.3965,
+            0.3043
           ]
         },
         "node-v8": {
@@ -2501,14 +2501,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.4804,
-          "median_wall_ms": 25.143166,
-          "median_rss_kib": 33856,
+          "median_ms": 0.3668,
+          "median_wall_ms": 24.205875,
+          "median_rss_kib": 31552,
           "check": "306537848",
           "runs": [
-            0.7663,
-            0.4804,
-            0.3712
+            0.527,
+            0.3668,
+            0.298
           ]
         },
         "node-v8": {
@@ -2739,14 +2739,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.7035,
-          "median_wall_ms": 30.7895,
-          "median_rss_kib": 38864,
+          "median_ms": 0.5073,
+          "median_wall_ms": 26.743625,
+          "median_rss_kib": 31008,
           "check": "-994722320",
           "runs": [
-            1.1498,
-            0.7035,
-            0.5877
+            0.7925,
+            0.5073,
+            0.3989
           ]
         },
         "node-v8": {
@@ -2977,14 +2977,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.5568,
-          "median_wall_ms": 25.787209,
-          "median_rss_kib": 37248,
+          "median_ms": 0.4422,
+          "median_wall_ms": 24.522291,
+          "median_rss_kib": 32880,
           "check": "69206560",
           "runs": [
-            0.8649,
-            0.5568,
-            0.4241
+            0.7237,
+            0.4422,
+            0.3572
           ]
         },
         "node-v8": {
@@ -3215,14 +3215,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.4459,
-          "median_wall_ms": 25.250167,
-          "median_rss_kib": 35392,
+          "median_ms": 0.3163,
+          "median_wall_ms": 22.646166,
+          "median_rss_kib": 29504,
           "check": "-2044410624",
           "runs": [
-            0.7239,
-            0.4459,
-            0.3569
+            0.4523,
+            0.3163,
+            0.2517
           ]
         },
         "node-v8": {
@@ -3453,14 +3453,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.2235,
-          "median_wall_ms": 18.401958,
-          "median_rss_kib": 20576,
+          "median_ms": 0.089,
+          "median_wall_ms": 15.292125,
+          "median_rss_kib": 17792,
           "check": "82862080",
           "runs": [
-            0.3254,
-            0.2235,
-            0.1842
+            0.1245,
+            0.089,
+            0.0782
           ]
         },
         "node-v8": {
@@ -3691,14 +3691,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.3136,
-          "median_wall_ms": 22.981,
-          "median_rss_kib": 21344,
+          "median_ms": 0.0949,
+          "median_wall_ms": 17.555667,
+          "median_rss_kib": 17840,
           "check": "82862080",
           "runs": [
-            0.4244,
-            0.3136,
-            0.2593
+            0.1314,
+            0.0949,
+            0.0739
           ]
         },
         "node-v8": {
@@ -3929,14 +3929,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.0988,
-          "median_wall_ms": 24.944333,
-          "median_rss_kib": 37392,
+          "median_ms": 0.8151,
+          "median_wall_ms": 23.52375,
+          "median_rss_kib": 33264,
           "check": "4096",
           "runs": [
-            1.5966,
-            1.0988,
-            0.8844
+            1.1925,
+            0.8151,
+            0.6427
           ]
         },
         "node-v8": {
@@ -4167,14 +4167,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.7995,
-          "median_wall_ms": 32.09625,
-          "median_rss_kib": 35520,
+          "median_ms": 0.7648,
+          "median_wall_ms": 31.448459,
+          "median_rss_kib": 29696,
           "check": "1000050040000",
           "runs": [
-            1.2569,
-            0.7995,
-            0.6606
+            1.2548,
+            0.7648,
+            0.6414
           ]
         },
         "node-v8": {
@@ -4405,14 +4405,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.2825,
-          "median_wall_ms": 19.612958,
-          "median_rss_kib": 24016,
+          "median_ms": 0.1951,
+          "median_wall_ms": 18.539625,
+          "median_rss_kib": 34320,
           "check": "73179",
           "runs": [
-            0.3804,
-            0.2825,
-            0.2257
+            0.3224,
+            0.1951,
+            0.1523
           ]
         },
         "node-v8": {
@@ -4643,14 +4643,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 4.3174,
-          "median_wall_ms": 58.920334,
-          "median_rss_kib": 103312,
+          "median_ms": 1.6138,
+          "median_wall_ms": 33.62725,
+          "median_rss_kib": 100800,
           "check": "50331652",
           "runs": [
-            5.331,
-            4.3174,
-            4.1812
+            1.7484,
+            1.6138,
+            1.3269
           ]
         },
         "node-v8": {

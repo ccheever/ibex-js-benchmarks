@@ -42,12 +42,12 @@
     },
     {
       "id": "bun-aot",
-      "label": "Bun AOT (--compile)",
+      "label": "Bun 1.5 AOT (--compile --aot)",
       "category": "aot",
-      "jit": true,
+      "jit": false,
       "aot": true,
-      "binBytes": 92752752,
-      "version": "1.3.14"
+      "binBytes": 83323856,
+      "version": "1.5.0"
     },
     {
       "id": "node-v8",
@@ -879,14 +879,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.9367,
-          "median_wall_ms": 58.090908,
-          "median_rss_kib": 52992,
+          "median_ms": 0.4454,
+          "median_wall_ms": 21.66563,
+          "median_rss_kib": 27648,
           "check": "1834000098",
           "runs": [
-            0.9547,
-            0.844,
-            0.9367
+            0.443,
+            0.4454,
+            0.4541
           ]
         },
         "node-v8": {
@@ -1047,14 +1047,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 2.6485,
-          "median_wall_ms": 108.479366,
-          "median_rss_kib": 83712,
+          "median_ms": 1.8239,
+          "median_wall_ms": 64.627395,
+          "median_rss_kib": 27648,
           "check": "-240866684",
           "runs": [
-            2.6485,
-            4.1444,
-            2.4724
+            1.8239,
+            1.7747,
+            2.7724
           ]
         },
         "node-v8": {
@@ -1215,14 +1215,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 2.2963,
-          "median_wall_ms": 90.503376,
-          "median_rss_kib": 79104,
+          "median_ms": 0.8953,
+          "median_wall_ms": 36.511056,
+          "median_rss_kib": 28416,
           "check": "-1636085280",
           "runs": [
-            2.3254,
-            2.288,
-            2.2963
+            0.8953,
+            0.9017,
+            0.8942
           ]
         },
         "node-v8": {
@@ -1383,14 +1383,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.3311,
-          "median_wall_ms": 30.248841,
-          "median_rss_kib": 51456,
+          "median_ms": 0.1242,
+          "median_wall_ms": 11.397753,
+          "median_rss_kib": 19200,
           "check": "1330282902",
           "runs": [
-            0.3311,
-            0.331,
-            0.3388
+            0.1286,
+            0.1235,
+            0.1242
           ]
         },
         "node-v8": {
@@ -1551,14 +1551,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 2.984,
-          "median_wall_ms": 109.124304,
-          "median_rss_kib": 79872,
+          "median_ms": 0.6739,
+          "median_wall_ms": 30.470342,
+          "median_rss_kib": 25344,
           "check": "-2038886114",
           "runs": [
-            3.0004,
-            2.9719,
-            2.984
+            0.6804,
+            0.6598,
+            0.6739
           ]
         },
         "node-v8": {
@@ -1719,14 +1719,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.2548,
-          "median_wall_ms": 58.334774,
-          "median_rss_kib": 59136,
+          "median_ms": 0.7065,
+          "median_wall_ms": 31.103652,
+          "median_rss_kib": 29952,
           "check": "306537848",
           "runs": [
-            1.2462,
-            1.3298,
-            1.2548
+            0.733,
+            0.7065,
+            0.6972
           ]
         },
         "node-v8": {
@@ -1887,14 +1887,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.8242,
-          "median_wall_ms": 75.142,
-          "median_rss_kib": 77568,
+          "median_ms": 0.9049,
+          "median_wall_ms": 35.60085,
+          "median_rss_kib": 28416,
           "check": "-994722320",
           "runs": [
-            1.8187,
-            1.8537,
-            1.8242
+            0.9049,
+            0.9152,
+            0.8936
           ]
         },
         "node-v8": {
@@ -2055,14 +2055,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.7724,
-          "median_wall_ms": 64.961981,
-          "median_rss_kib": 62976,
+          "median_ms": 0.9504,
+          "median_wall_ms": 33.244694,
+          "median_rss_kib": 30720,
           "check": "69206560",
           "runs": [
-            1.7324,
-            1.7724,
-            2.705
+            0.957,
+            0.9504,
+            0.9149
           ]
         },
         "node-v8": {
@@ -2223,14 +2223,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.5681,
-          "median_wall_ms": 70.527003,
-          "median_rss_kib": 83712,
+          "median_ms": 0.5617,
+          "median_wall_ms": 24.769277,
+          "median_rss_kib": 26112,
           "check": "-2044410624",
           "runs": [
-            1.606,
-            1.5681,
-            1.566
+            0.5598,
+            0.5617,
+            0.5684
           ]
         },
         "node-v8": {
@@ -2391,14 +2391,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.2381,
-          "median_wall_ms": 23.467603,
-          "median_rss_kib": 38400,
+          "median_ms": 0.0786,
+          "median_wall_ms": 7.312102,
+          "median_rss_kib": 15360,
           "check": "82862080",
           "runs": [
-            0.2366,
-            0.2381,
-            0.2382
+            0.0792,
+            0.0786,
+            0.0779
           ]
         },
         "node-v8": {
@@ -2559,14 +2559,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.4921,
-          "median_wall_ms": 35.673663,
-          "median_rss_kib": 38400,
+          "median_ms": 0.0787,
+          "median_wall_ms": 9.248158,
+          "median_rss_kib": 15360,
           "check": "82862080",
           "runs": [
-            0.3729,
-            0.4921,
-            0.5231
+            0.0787,
+            0.0807,
+            0.0787
           ]
         },
         "node-v8": {
@@ -2727,14 +2727,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 5.362,
-          "median_wall_ms": 101.127742,
-          "median_rss_kib": 54528,
+          "median_ms": 1.4263,
+          "median_wall_ms": 26.510469,
+          "median_rss_kib": 30720,
           "check": "4096",
           "runs": [
-            5.362,
-            6.1135,
-            5.2621
+            1.4632,
+            1.3795,
+            1.4263
           ]
         },
         "node-v8": {
@@ -2895,14 +2895,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 1.7043,
-          "median_wall_ms": 74.013997,
-          "median_rss_kib": 76032,
+          "median_ms": 1.5132,
+          "median_wall_ms": 49.895048,
+          "median_rss_kib": 27648,
           "check": "1000050040000",
           "runs": [
-            1.7149,
-            1.6788,
-            1.7043
+            1.5132,
+            1.5424,
+            1.5021
           ]
         },
         "node-v8": {
@@ -3063,14 +3063,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 0.679,
-          "median_wall_ms": 39.760667,
-          "median_rss_kib": 46848,
+          "median_ms": 0.4797,
+          "median_wall_ms": 20.388303,
+          "median_rss_kib": 31488,
           "check": "73179",
           "runs": [
-            0.6947,
-            0.6681,
-            0.679
+            0.5088,
+            0.4779,
+            0.4797
           ]
         },
         "node-v8": {
@@ -3231,14 +3231,14 @@
         },
         "bun-aot": {
           "ok": true,
-          "median_ms": 14.7975,
-          "median_wall_ms": 200.006528,
-          "median_rss_kib": 134860,
+          "median_ms": 2.864,
+          "median_wall_ms": 65.381346,
+          "median_rss_kib": 81408,
           "check": "50331652",
           "runs": [
-            15.0372,
-            14.7975,
-            14.6552
+            2.864,
+            2.8789,
+            2.8493
           ]
         },
         "node-v8": {
