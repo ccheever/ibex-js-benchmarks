@@ -187,7 +187,7 @@
       Head-to-head comparison of <strong>Ibex3</strong> (<code>origin/main</code> <code>0f32e15</code> — Interpreter / JIT-less, Native AOT, and JIT)
       against <strong>Chamois</strong> (Interpreter, C11 AOT, JIT), <strong>Bun</strong> (JSC JIT &amp; AOT), <strong>Node.js</strong> (V8 JIT &amp; <code>--jitless</code>),
       <strong>JavaScriptCore</strong> (JIT &amp; <code>--useJIT=false</code>), <strong>Hermes</strong>, <strong>QuickJS-ng</strong>, <strong>PrimJS</strong>,
-      <strong>Lumen</strong> (Bytecode &amp; ARM64 JIT), <strong>Brimstone</strong>, <strong>Boa</strong>, and <strong>Jillclimb</strong>.
+      <strong>Lumen</strong> (Bytecode &amp; ARM64 JIT), <strong>Brimstone</strong>, and <strong>Boa</strong>.
     </p>
     <div class="meta-pills" id="meta-pills"></div>
   </div>
@@ -241,7 +241,7 @@
 <footer>
   <div class="container">
     Generated on <span id="gen-date"></span> · All workloads run identically across engines with deterministic answer verification ·
-    Ibex3 <code>origin/main</code> (<code>0f32e15</code>) vs Chamois (<code>4da00e8</code>), Lumen (<code>8103775</code>), Brimstone (<code>3688945</code>), Boa (<code>a16783b</code>), Jillclimb (<code>0ebfe1c</code>), QuickJS-ng (<code>664effe</code>), PrimJS (<code>6adcf08</code>), Hermes, Bun, Node/V8, JSC.
+    Ibex3 <code>origin/main</code> (<code>0f32e15</code>) vs Chamois (<code>4da00e8</code>), Lumen (<code>8103775</code>), Brimstone (<code>3688945</code>), Boa (<code>a16783b</code>), QuickJS-ng (<code>664effe</code>), PrimJS (<code>6adcf08</code>), Hermes, One/Bun 1.5, Node/V8, JSC.
   </div>
 </footer>
 
@@ -366,7 +366,7 @@ function renderHeadlines() {
   `).join('');
 
   const pills = Object.entries(DATA).map(([k, d]) =>
-    `<div class="pill"><strong>${PLATFORM_LABELS[k] || k}:</strong> ${d.engines.length} engines</div>`
+    `<div class="pill"><strong>${PLATFORM_LABELS[k] || k}:</strong> ${d.engines.filter(e => e.id !== 'jillclimb').length} engines</div>`
   );
   document.getElementById('meta-pills').innerHTML = pills.join('');
   document.getElementById('gen-date').textContent = new Date().toISOString().slice(0, 10);
@@ -376,7 +376,7 @@ function renderPlatform() {
   const d = DATA[currentPlatform];
   if (!d) return;
 
-  const engines = d.engines.filter(matchesFilter);
+  const engines = d.engines.filter(e => e.id !== 'jillclimb' && matchesFilter(e));
   const engById = Object.fromEntries(d.engines.map(e => [e.id, e]));
 
   // V8-v7 bars
