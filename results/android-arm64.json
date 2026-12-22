@@ -29,7 +29,8 @@
       "jit": false,
       "aot": true,
       "binBytes": 11668520,
-      "version": "origin/main 0f32e15"
+      "version": "origin/main 0f32e15",
+      "binNote": "compiled V8-v7 AOT binary (app binary ~4.5 MB)"
     },
     {
       "id": "one-bun-aot",
@@ -38,7 +39,8 @@
       "jit": false,
       "aot": true,
       "binBytes": 160727240,
-      "version": "onejs/bun-engine v0.3.0"
+      "version": "onejs/bun-engine v0.3.0",
+      "binNote": "unstripped libbun.so"
     },
     {
       "id": "quickjs-ng",

@@ -28,8 +28,9 @@
       "category": "ibex",
       "jit": false,
       "aot": true,
-      "binBytes": 15193104,
-      "version": "origin/main 0f32e15"
+      "binBytes": 4637984,
+      "version": "origin/main 0f32e15",
+      "binNote": "compiled app binary"
     },
     {
       "id": "chamois-interp",
@@ -55,8 +56,9 @@
       "category": "chamois",
       "jit": false,
       "aot": true,
-      "binBytes": 15791608,
-      "version": "4da00e8"
+      "binBytes": 11756800,
+      "version": "4da00e8",
+      "binNote": "compiled app binary"
     },
     {
       "id": "bun",
@@ -74,7 +76,8 @@
       "jit": false,
       "aot": true,
       "binBytes": 135742162,
-      "version": "one/bun-1.5.0"
+      "version": "one/bun-1.5.0",
+      "binNote": "standalone --compile --aot binary"
     },
     {
       "id": "node-v8",
@@ -82,8 +85,9 @@
       "category": "jit",
       "jit": true,
       "aot": false,
-      "binBytes": 132848,
-      "version": null
+      "binBytes": 57140096,
+      "version": null,
+      "binNote": "libnode.147.dylib (excl. ICU/libuv)"
     },
     {
       "id": "node-v8-jitless",
@@ -91,8 +95,9 @@
       "category": "jitless",
       "jit": false,
       "aot": false,
-      "binBytes": 132848,
-      "version": null
+      "binBytes": 57140096,
+      "version": null,
+      "binNote": "libnode.147.dylib (excl. ICU/libuv)"
     },
     {
       "id": "jsc",
@@ -100,8 +105,9 @@
       "category": "jit",
       "jit": true,
       "aot": false,
-      "binBytes": 393024,
-      "version": null
+      "binBytes": null,
+      "version": null,
+      "binNote": "OS system framework (~35 MB dyld cache)"
     },
     {
       "id": "jsc-jitless",
@@ -109,8 +115,9 @@
       "category": "jitless",
       "jit": false,
       "aot": false,
-      "binBytes": 393024,
-      "version": null
+      "binBytes": null,
+      "version": null,
+      "binNote": "OS system framework (~35 MB dyld cache)"
     },
     {
       "id": "hermes",

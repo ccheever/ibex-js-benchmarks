@@ -28,8 +28,9 @@
       "category": "ibex",
       "jit": false,
       "aot": true,
-      "binBytes": 18237024,
-      "version": "origin/main 0f32e15"
+      "binBytes": 4508876,
+      "version": "origin/main 0f32e15",
+      "binNote": "compiled app binary"
     },
     {
       "id": "bun",
@@ -47,7 +48,8 @@
       "jit": false,
       "aot": true,
       "binBytes": 83323856,
-      "version": "1.5.0"
+      "version": "1.5.0",
+      "binNote": "standalone --compile --aot binary"
     },
     {
       "id": "node-v8",
