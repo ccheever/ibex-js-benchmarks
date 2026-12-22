@@ -28,9 +28,8 @@
       "category": "ibex",
       "jit": false,
       "aot": true,
-      "binBytes": 4637984,
-      "version": "origin/main 0f32e15",
-      "binNote": "compiled app binary"
+      "binBytes": 15193104,
+      "version": "origin/main 0f32e15"
     },
     {
       "id": "chamois-interp",
@@ -56,9 +55,8 @@
       "category": "chamois",
       "jit": false,
       "aot": true,
-      "binBytes": 11756800,
-      "version": "4da00e8",
-      "binNote": "compiled app binary"
+      "binBytes": 15791608,
+      "version": "4da00e8"
     },
     {
       "id": "bun",
@@ -76,8 +74,7 @@
       "jit": false,
       "aot": true,
       "binBytes": 135742162,
-      "version": "one/bun-1.5.0",
-      "binNote": "standalone --compile --aot binary"
+      "version": "one/bun-1.5.0"
     },
     {
       "id": "node-v8",
@@ -85,9 +82,8 @@
       "category": "jit",
       "jit": true,
       "aot": false,
-      "binBytes": 57140096,
-      "version": null,
-      "binNote": "libnode.147.dylib (excl. ICU/libuv)"
+      "binBytes": 132848,
+      "version": null
     },
     {
       "id": "node-v8-jitless",
@@ -95,9 +91,8 @@
       "category": "jitless",
       "jit": false,
       "aot": false,
-      "binBytes": 57140096,
-      "version": null,
-      "binNote": "libnode.147.dylib (excl. ICU/libuv)"
+      "binBytes": 132848,
+      "version": null
     },
     {
       "id": "jsc",
@@ -105,9 +100,8 @@
       "category": "jit",
       "jit": true,
       "aot": false,
-      "binBytes": null,
-      "version": null,
-      "binNote": "OS system framework (~35 MB dyld cache)"
+      "binBytes": 393024,
+      "version": null
     },
     {
       "id": "jsc-jitless",
@@ -115,9 +109,8 @@
       "category": "jitless",
       "jit": false,
       "aot": false,
-      "binBytes": null,
-      "version": null,
-      "binNote": "OS system framework (~35 MB dyld cache)"
+      "binBytes": 393024,
+      "version": null
     },
     {
       "id": "hermes",
@@ -593,8 +586,62 @@
       ]
     },
     "bun-aot": {
-      "ok": false,
-      "error": "exit 1: 1023 |       l = xl * l + ((m & 8191) << 13) + w_array[j] + c2;\n1024 |       c2 = (l >> 26) + (m >> 13) + xh * h;\n1025 |       w_array[j++] = l & 67108863;\n1026 |     }\n1027 |     return c2;\n1028 |   setupEngine = function(fn, bits) {\n                    ^\nReferenceError: setupEngine is not defined\n"
+      "ok": true,
+      "median": {
+        "Richards": 94683,
+        "DeltaBlue": 31327,
+        "Crypto": 145259,
+        "RayTrace": 222071,
+        "EarleyBoyer": 150641,
+        "RegExp": 37821,
+        "Splay": 108033,
+        "NavierStokes": 191288,
+        "Score": 101118,
+        "wall_ms": 20038.514625,
+        "rss_kib": 364096
+      },
+      "runs": [
+        {
+          "Richards": 95615,
+          "DeltaBlue": 30011,
+          "Crypto": 145552,
+          "RayTrace": 224365,
+          "EarleyBoyer": 150641,
+          "RegExp": 38352,
+          "Splay": 103991,
+          "NavierStokes": 192030,
+          "Score": 100980,
+          "wall_ms": 20878.837666,
+          "rss_kib": 1954656
+        },
+        {
+          "Richards": 94683,
+          "DeltaBlue": 31525,
+          "Crypto": 145249,
+          "RayTrace": 218889,
+          "EarleyBoyer": 149446,
+          "RegExp": 37821,
+          "Splay": 108033,
+          "NavierStokes": 188616,
+          "Score": 101118,
+          "wall_ms": 20038.514625,
+          "rss_kib": 364096
+        },
+        {
+          "Richards": 92901,
+          "DeltaBlue": 31327,
+          "Crypto": 145259,
+          "RayTrace": 222071,
+          "EarleyBoyer": 150820,
+          "RegExp": 37222,
+          "Splay": 110534,
+          "NavierStokes": 191288,
+          "Score": 101362,
+          "wall_ms": 20034.146042,
+          "rss_kib": 362800
+        }
+      ],
+      "note": "Object.prototype.inheritsFrom shimmed for Bun read-only prototypes"
     },
     "node-v8": {
       "ok": true,

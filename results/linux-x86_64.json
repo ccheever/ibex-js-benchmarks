@@ -363,8 +363,62 @@
       ]
     },
     "bun-aot": {
-      "ok": false,
-      "error": "exit 1: 1023 |       l = xl * l + ((m & 8191) << 13) + w_array[j] + c2;\n1024 |       c2 = (l >> 26) + (m >> 13) + xh * h;\n1025 |       w_array[j++] = l & 67108863;\n1026 |     }\n1027 |     return c2;\n1028 |   setupEngine = function(fn, bits) {\n                    ^\nReferenceError: setupEngine is not defined\n"
+      "ok": true,
+      "median": {
+        "Richards": 56872,
+        "DeltaBlue": 15419,
+        "Crypto": 77572,
+        "RayTrace": 102636,
+        "EarleyBoyer": 72396,
+        "RegExp": 22002,
+        "Splay": 47884,
+        "NavierStokes": 113857,
+        "Score": 52401,
+        "wall_ms": 20101.663162,
+        "rss_kib": 426228
+      },
+      "runs": [
+        {
+          "Richards": 56872,
+          "DeltaBlue": 15419,
+          "Crypto": 77096,
+          "RayTrace": 104116,
+          "EarleyBoyer": 69297,
+          "RegExp": 21184,
+          "Splay": 48324,
+          "NavierStokes": 113857,
+          "Score": 52401,
+          "wall_ms": 20101.663162,
+          "rss_kib": 426228
+        },
+        {
+          "Richards": 56250,
+          "DeltaBlue": 15392,
+          "Crypto": 77572,
+          "RayTrace": 102636,
+          "EarleyBoyer": 77774,
+          "RegExp": 22002,
+          "Splay": 47884,
+          "NavierStokes": 116378,
+          "Score": 53361,
+          "wall_ms": 20089.152854,
+          "rss_kib": 421608
+        },
+        {
+          "Richards": 57112,
+          "DeltaBlue": 15736,
+          "Crypto": 77688,
+          "RayTrace": 101896,
+          "EarleyBoyer": 72396,
+          "RegExp": 22252,
+          "Splay": 39181,
+          "NavierStokes": 88743,
+          "Score": 50125,
+          "wall_ms": 20111.643823,
+          "rss_kib": 447700
+        }
+      ],
+      "note": "Object.prototype.inheritsFrom shimmed for Bun read-only prototypes"
     },
     "node-v8": {
       "ok": true,

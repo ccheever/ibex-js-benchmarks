@@ -339,6 +339,60 @@
           "wall_ms": 22514.284011
         }
       ]
+    },
+    "one-bun-aot": {
+      "ok": true,
+      "median": {
+        "Richards": 79009,
+        "DeltaBlue": 21092,
+        "Crypto": 72928,
+        "RayTrace": 158284,
+        "EarleyBoyer": 65393,
+        "RegExp": 24002,
+        "Splay": 14281,
+        "NavierStokes": 118126,
+        "Score": 52182,
+        "wall_ms": 22660.400451
+      },
+      "runs": [
+        {
+          "Richards": 78843,
+          "DeltaBlue": 21111,
+          "Crypto": 72928,
+          "RayTrace": 159764,
+          "EarleyBoyer": 70218,
+          "RegExp": 23959,
+          "Splay": 14281,
+          "NavierStokes": 117978,
+          "Score": 52182,
+          "wall_ms": 22592.015478
+        },
+        {
+          "Richards": 79009,
+          "DeltaBlue": 21092,
+          "Crypto": 73120,
+          "RayTrace": 158284,
+          "EarleyBoyer": 65393,
+          "RegExp": 24002,
+          "Splay": 14127,
+          "NavierStokes": 118126,
+          "Score": 51633,
+          "wall_ms": 22857.492868
+        },
+        {
+          "Richards": 79158,
+          "DeltaBlue": 21045,
+          "Crypto": 72902,
+          "RayTrace": 157914,
+          "EarleyBoyer": 65347,
+          "RegExp": 24688,
+          "Splay": 17365,
+          "NavierStokes": 118157,
+          "Score": 53129,
+          "wall_ms": 22660.400451
+        }
+      ],
+      "note": "Object.prototype.inheritsFrom shimmed for Bun read-only prototypes"
     }
   },
   "workloads": {

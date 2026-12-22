@@ -20,8 +20,7 @@
       "jit": false,
       "aot": true,
       "binBytes": 11720472,
-      "version": "origin/main 0f32e15",
-      "binNote": "compiled V8-v7 AOT binary (app binary ~4.6 MB)"
+      "version": "origin/main 0f32e15"
     },
     {
       "id": "one-bun-aot",
@@ -30,8 +29,7 @@
       "jit": false,
       "aot": true,
       "binBytes": 48741488,
-      "version": "onejs/bun-engine 0.3.0-canary.bun-1.5.0",
-      "binNote": "dead-stripped BunEngine.o executable"
+      "version": "onejs/bun-engine 0.3.0-canary.bun-1.5.0"
     },
     {
       "id": "quickjs-ng",
@@ -326,6 +324,60 @@
           "wall_ms": 20323.648542
         }
       ]
+    },
+    "one-bun-aot": {
+      "ok": true,
+      "median": {
+        "Richards": 97892,
+        "DeltaBlue": 29555,
+        "Crypto": 149544,
+        "RayTrace": 237980,
+        "EarleyBoyer": 163134,
+        "RegExp": 40680,
+        "Splay": 124893,
+        "NavierStokes": 197075,
+        "Score": 106731,
+        "wall_ms": 20282.186583
+      },
+      "runs": [
+        {
+          "Richards": 94221,
+          "DeltaBlue": 30328,
+          "Crypto": 144818,
+          "RayTrace": 226807,
+          "EarleyBoyer": 150036,
+          "RegExp": 37549,
+          "Splay": 107112,
+          "NavierStokes": 183719,
+          "Score": 100498,
+          "wall_ms": 20282.186583
+        },
+        {
+          "Richards": 97945,
+          "DeltaBlue": 29171,
+          "Crypto": 149544,
+          "RayTrace": 239460,
+          "EarleyBoyer": 163417,
+          "RegExp": 40680,
+          "Splay": 125618,
+          "NavierStokes": 197075,
+          "Score": 106731,
+          "wall_ms": 20269.941167
+        },
+        {
+          "Richards": 97892,
+          "DeltaBlue": 29555,
+          "Crypto": 150259,
+          "RayTrace": 237980,
+          "EarleyBoyer": 163134,
+          "RegExp": 41135,
+          "Splay": 124893,
+          "NavierStokes": 197817,
+          "Score": 106977,
+          "wall_ms": 20301.031542
+        }
+      ],
+      "note": "Object.prototype.inheritsFrom shimmed for Bun read-only prototypes"
     }
   },
   "workloads": {
